@@ -1,0 +1,8 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100" height="100" fill="#059669" rx="20"/>
+  <g transform="translate(50,45)">
+    <path d="M-8,-15 L-4,-8 L-12,-5 L-6,-2 L-8,8 L0,3 L8,8 L6,-2 L12,-5 L4,-8 L8,-15 L0,-10 Z" fill="#34D399" opacity="0.9"/>
+  </g>
+  <rect x="47" y="60" width="6" height="15" rx="1" fill="#6EE7B7" opacity="0.8"/>
+  <text x="50" y="92" font-family="Arial, sans-serif" font-size="8" text-anchor="middle" fill="white" font-weight="bold">ML</text>
+</svg>

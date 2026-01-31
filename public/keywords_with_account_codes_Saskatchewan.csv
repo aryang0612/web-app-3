@@ -1,0 +1,636 @@
+description,keyword,date,category,account_code,tax_description,tax_rate,status,username
+credit payer,credit payer,"July 3, 2025 6:25PM",Sales Revenue,,,,pending,kody
+Stripe,Stripe,"July 3, 2025 6:25PM",Sales Revenue,,,,pending,kody
+Deposit interest,Deposit interest,"July 3, 2025 6:25PM",Interest Income,270,,,pending,kody
+Interest Credit,Interest Credit,"July 3, 2025 6:25PM",Interest Income,270,,,pending,kody
+ACCT BAL REBATE,ACCT BAL REBATE,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+ANNUAL FEE,ANNUAL FEE,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+FACEBK,FACEBK,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+Facebook,Facebook,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+Kijiji Canada,Kijiji Canada,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+Mailchimp,Mailchimp,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+Membership fee,Membership fee,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+Monthly fee,Monthly fee,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+MONTHLY FIXED OVERDRAFT FEE,MONTHLY FIXED OVERDRAFT FEE,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+Monthly Plan Fee,Monthly Plan Fee,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+monthly service fee,monthly service fee,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+Network Fee Discount,Network Fee Discount,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+NSF Charge,NSF Charge,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+NSF item fee,NSF item fee,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+Overlimit Fee,Overlimit Fee,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+Pay-file fees,Pay-file fees,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+Service Charge,Service Charge,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+SITEGROUND HOSTING,SITEGROUND HOSTING,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+THREE PILLAR MEDIA,THREE PILLAR MEDIA,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+TUBEBUDDYCOM,TUBEBUDDYCOM,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+TYPEFORM,TYPEFORM,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+VAGARO INC,VAGARO INC,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+VISTAPRINT,VISTAPRINT,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+Withdrawl Fees,Withdrawl Fees,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+Yelpinc,Yelpinc,"July 3, 2025 6:25PM",Advertising,400,,,pending,kody
+Account Maintenance Fee,Account Maintenance Fee,"July 3, 2025 6:25PM",Bank Fees,404,,,pending,kody
+Bank Fee,Bank Fee,"July 3, 2025 6:25PM",Bank Fees,404,,,pending,kody
+Cancel-tfr,Cancel-tfr,"July 3, 2025 6:25PM",Bank Fees,404,,,pending,kody
+Cancel-tfr Fee,Cancel-tfr Fee,"July 3, 2025 6:25PM",Bank Fees,404,,,pending,kody
+E-TFR FEE,E-TFR FEE,"July 3, 2025 6:25PM",Bank Fees,404,,,pending,kody
+Fx Atm,Fx Atm,"July 3, 2025 6:25PM",Bank Fees,404,,,pending,kody
+INTERAC e-Transfer fee,INTERAC e-Transfer fee,"July 3, 2025 6:25PM",Bank Fees,404,,,pending,kody
+Monthly Account Fee,Monthly Account Fee,"July 3, 2025 6:25PM",Bank Fees,404,,,pending,kody
+Non-td Atm,Non-td Atm,"July 3, 2025 6:25PM",Bank Fees,404,,,pending,kody
+Nsf Paid Fee,Nsf Paid Fee,"July 3, 2025 6:25PM",Bank Fees,404,,,pending,kody
+Nsf Return Fee,Nsf Return Fee,"July 3, 2025 6:25PM",Bank Fees,404,,,pending,kody
+Rtn Nsf,Rtn Nsf,"July 3, 2025 6:25PM",Bank Fees,404,,,pending,kody
+Transaction fee,Transaction fee,"July 3, 2025 6:25PM",Bank Fees,404,,,pending,kody
+A & W,A & W,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+A S MEAT AND POULTRY,A S MEAT AND POULTRY,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+A Store,A Store,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+A&W DOUGLAS,A&W DOUGLAS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+AFRICAN CHOP BAR,AFRICAN CHOP BAR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+AHAD NOURRITURE,AHAD NOURRITURE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+ALI BABA PIZZA,ALI BABA PIZZA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+ANGRY OTTER,ANGRY OTTER,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+ANJAN'S DELIGHTS LTD,ANJAN'S DELIGHTS LTD,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+ARBY'S,ARBY'S,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+B&B RESTAURANT,B&B RESTAURANT,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Bad Alibi,Bad Alibi,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BASKIN ROBBINS,BASKIN ROBBINS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Baskin-Robbins,Baskin-Robbins,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BC LIQUOR,BC LIQUOR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BEACON BREW,BEACON BREW,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BEAR & JOEY,BEAR & JOEY,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Bed Bath And Beyond,Bed Bath And Beyond,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BELLS & WHISTLE,BELLS & WHISTLE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BIG WHEEL BURGE,BIG WHEEL BURGE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Bigg's Deli,Bigg's Deli,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BIRD BREW CAVE,BIRD BREW CAVE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BIRD COLD BEER,BIRD COLD BEER,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BLACK HONEY DESSERTS,BLACK HONEY DESSERTS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Black Sheep Coffee,Black Sheep Coffee,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BLACKFOOT TRUCK,BLACKFOOT TRUCK,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BODEGA ON MAIN,BODEGA ON MAIN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BON SUSHI,BON SUSHI,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BOOMTOWN,BOOMTOWN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BOOSTER JUICE,BOOSTER JUICE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BOSTON PIZZA,BOSTON PIZZA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BRASSERIE L'ECO,BRASSERIE L'ECO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BRASSERIE SAIGO,BRASSERIE SAIGO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BREAKWATER BISTRO,BREAKWATER BISTRO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Bridgehead Coffee,Bridgehead Coffee,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BRIGGS KITCHEN,BRIGGS KITCHEN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Browns Socialho,Browns Socialho,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BUCKY'S TAP HOU,BUCKY'S TAP HOU,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BUDS CANNABIS,BUDS CANNABIS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Burger,Burger,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BURGER CRUSH,BURGER CRUSH,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+BURGER KING,BURGER KING,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CACTUS CLUB,CACTUS CLUB,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Cactus Club Cafe,Cactus Club Cafe,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Cafe,Cafe,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CAFE MEXICO,CAFE MEXICO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CAFFE FRANCESCO,CAFFE FRANCESCO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CALG CO-OP WINE,CALG CO-OP WINE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Captain Pizza Donair,Captain Pizza Donair,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CARNIVORE MEATS,CARNIVORE MEATS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CASCADIA LIQUOR,CASCADIA LIQUOR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Casino Lethbrid,Casino Lethbrid,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CEDAR GRILL,CEDAR GRILL,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CENSAI ROLL,CENSAI ROLL,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CHEERS BOSTON,CHEERS BOSTON,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CHIPOTLE,CHIPOTLE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CHORIZO & CO.,CHORIZO & CO.,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CHRISTIE'S PUB,CHRISTIE'S PUB,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Chuck's,Chuck's,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CITRUS & CANE,CITRUS & CANE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Coffee,Coffee,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CORK AND BARREL,CORK AND BARREL,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CROISSANT CROIS,CROISSANT CROIS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+CROOKED GOOSE,CROOKED GOOSE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Crown Anchor Pub,Crown Anchor Pub,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Crown Liqu,Crown Liqu,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Curryer,Curryer,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+DAIRY QUEEN,DAIRY QUEEN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+DARCY'S PUB,DARCY'S PUB,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+DENNY'S,DENNY'S,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+DHESI MEAT SHOP,DHESI MEAT SHOP,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+DISCOVERY COFFE,DISCOVERY COFFE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Domino's,Domino's,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+DOMINOS PIZZA,DOMINOS PIZZA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+DRIFTWOOD,DRIFTWOOD,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+DRIFTWOOD RESTA,DRIFTWOOD RESTA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Earls Kitchen,Earls Kitchen,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+EARLS YALET,EARLS YALET,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+EATALY BOSTON,EATALY BOSTON,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+EDO JAPAN TELEC,EDO JAPAN TELEC,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+END DIVE,END DIVE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+ESPRESSO CAFE,ESPRESSO CAFE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+EUREST-VICT AIR,EUREST-VICT AIR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+EVA SCHNITZELHA,EVA SCHNITZELHA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+FIFTH ST BAR,FIFTH ST BAR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+FINCA COFFEE,FINCA COFFEE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+FINNIGAN'S PUB,FINNIGAN'S PUB,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Firehouse Sub,Firehouse Sub,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Firestone Resta,Firestone Resta,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+FIX COFFEE,FIX COFFEE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+FLOYD'S DINER,FLOYD'S DINER,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+FLYING D?S GRILL,FLYING D?S GRILL,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Food Stuff Es,Food Stuff Es,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+FRANKIE'S BARBE,FRANKIE'S BARBE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+FRESH TANDOORI,FRESH TANDOORI,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+FRESH VAPE COMP,FRESH VAPE COMP,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+FRESHCO,FRESHCO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Freshii - Cross,Freshii - Cross,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+FROMAGERIE,FROMAGERIE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+FUDO JAPANESE,FUDO JAPANESE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Garage,Garage,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+GIGI'S ITALIAN,GIGI'S ITALIAN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+GIGIS ITALIAN,GIGIS ITALIAN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+GLC BAR AND GRI,GLC BAR AND GRI,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+GLO RESTAURANT,GLO RESTAURANT,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+GOLF TOWN,GOLF TOWN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Good Times,Good Times,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+GOODFELLAS,GOODFELLAS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+GOZEN SUSHI,GOZEN SUSHI,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+GRANDVIEW CORNE,GRANDVIEW CORNE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Great Canadian Liquor,Great Canadian Liquor,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+GRETA YYC,GRETA YYC,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+GRILL N CHIL,GRILL N CHIL,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+GRINDSTONE CAFE,GRINDSTONE CAFE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Grower Direct,Grower Direct,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+GUANGZHOU GARDE,GUANGZHOU GARDE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Harvey's,Harvey's,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Harveys,Harveys,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+HERON ROCK BIST,HERON ROCK BIST,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+HOTHOUSE PIZZA,HOTHOUSE PIZZA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+HOUSE OF BOATEN,HOUSE OF BOATEN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+HOWL BREWIN,HOWL BREWIN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Hudson News St,Hudson News St,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Hudsons Canada's Pub,Hudsons Canada's Pub,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Hy Steakhouse,Hy Steakhouse,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+HY'S STEAKHOUSE,HY'S STEAKHOUSE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+J & J WONTON NO,J & J WONTON NO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+JACK'S CHINESE,JACK'S CHINESE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+JACKSONS ICE CREAM,JACKSONS ICE CREAM,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+JAM CAFE,JAM CAFE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+JINYA RAMEN,JINYA RAMEN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Joey's,Joey's,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+JOJO'S CHIC,JOJO'S CHIC,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+JUGO JUICE,JUGO JUICE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Juice To Go,Juice To Go,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+JUS JUGO JUICE,JUS JUGO JUICE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+KAM TOU SEAFOOD,KAM TOU SEAFOOD,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+KEATING LIQUOR,KEATING LIQUOR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+KEATING PIZZA,KEATING PIZZA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+KFC,KFC,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+KITCHEN AND COM,KITCHEN AND COM,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+KITCOFFEE,KITCOFFEE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+KJ WINE & SPIRI,KJ WINE & SPIRI,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+KOTO JAPANESE,KOTO JAPANESE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Krispy Kreme,Krispy Kreme,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+KUMA NOODLE JAP,KUMA NOODLE JAP,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+KUNG PAO WOK,KUNG PAO WOK,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+LA TAQUERIA PIN,LA TAQUERIA PIN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+LAILALAILA,LAILALAILA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Lakeview Bakery,Lakeview Bakery,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+LAST BEST BREWING,LAST BEST BREWING,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+LEOPOLD'S RESTU,LEOPOLD'S RESTU,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Lethbridge Liquor,Lethbridge Liquor,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Lethbridge Meat,Lethbridge Meat,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+LIDO WATERFRONT,LIDO WATERFRONT,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Lids,Lids,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+LINA'S ITALIAN,LINA'S ITALIAN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+LIQUOR PLUS,LIQUOR PLUS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+LITTLE CAESARS,LITTLE CAESARS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+LITTLE THAI,LITTLE THAI,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+LL BEAN,LL BEAN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+LOGHOUSE PUB,LOGHOUSE PUB,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+LOS CUERVOS,LOS CUERVOS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MABRASSERIE COO,MABRASSERIE COO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MANCHU WOK,MANCHU WOK,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Mary Browns,Mary Browns,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MAUDE HUNTER'S,MAUDE HUNTER'S,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MAUDE HUNTERS,MAUDE HUNTERS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MAUDE HUNTERS P,MAUDE HUNTERS P,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+McDonald's,McDonald's,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+McDonalds,McDonalds,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Meadow Lane,Meadow Lane,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MEET ON BLANSHA,MEET ON BLANSHA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MENBOW RAMEN,MENBOW RAMEN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MESA FAMILIAR,MESA FAMILIAR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+METRO LIQUOR,METRO LIQUOR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MILESTONES VICT,MILESTONES VICT,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MILK BAR,MILK BAR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MODEL MILK,MODEL MILK,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Mojos Craft Pub,Mojos Craft Pub,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Montana's BBQ,Montana's BBQ,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MOON DISTILLERY,MOON DISTILLERY,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MOSI BAKERY CAF,MOSI BAKERY CAF,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Moxie's Grill,Moxie's Grill,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Moxie's Lethbri,Moxie's Lethbri,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Mr Pretzels,Mr Pretzels,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Mucho Burrito,Mucho Burrito,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+MUNGO SUE?S,MUNGO SUE?S,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+NANCY GO YAYA E,NANCY GO YAYA E,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+NATIONAL 10,NATIONAL 10,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+NERO BELGIAN WA,NERO BELGIAN WA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+NORDSTROM RESTAURANT,NORDSTROM RESTAURANT,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+NUBO JAPANESE T,NUBO JAPANESE T,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+OAK BAY SEAFOOD,OAK BAY SEAFOOD,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+OEB BREAKFAST,OEB BREAKFAST,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+OEB BREAKFAST CO,OEB BREAKFAST CO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Olive Garden,Olive Garden,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Orange Julius,Orange Julius,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+ORIGINAL JOE'S,ORIGINAL JOE'S,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+OTTAVIO,OTTAVIO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Owl Acoustic Lo,Owl Acoustic Lo,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Owl Acoustic Lounge,Owl Acoustic Lounge,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+OXY PUB,OXY PUB,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Panago,Panago,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+PANDA ISLAND,PANDA ISLAND,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Papa John's Piz,Papa John's Piz,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Peavey Mart,Peavey Mart,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+PELICAN BREWING,PELICAN BREWING,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+PENCO LIQUOR TI,PENCO LIQUOR TI,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Peoples Jewelle,Peoples Jewelle,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Peter Drive,Peter Drive,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+PHO,PHO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+PHO 51,PHO 51,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+PICNIC TOO,PICNIC TOO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Pizza,Pizza,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+PIZZA 64,PIZZA 64,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+PIZZA HUT,PIZZA HUT,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Pizza Pizza,Pizza Pizza,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+PIZZA SOOKE,PIZZA SOOKE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+PLATES EATERY,PLATES EATERY,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+POPEYES,POPEYES,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+PORK AND PICKLE,PORK AND PICKLE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+PORT BROWNING,PORT BROWNING,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Prairie Inn,Prairie Inn,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Prime Catering,Prime Catering,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Pure Kitchen,Pure Kitchen,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+QUALITY FOODS,QUALITY FOODS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+QUATTRO AT WHIS,QUATTRO AT WHIS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Quesada Burrito,Quesada Burrito,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+RAMEN ARASH,RAMEN ARASH,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+RAMEN GOJIRO,RAMEN GOJIRO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+RC PURDY CHOCOL,RC PURDY CHOCOL,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+RED'S DINER,RED'S DINER,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Restaurant,Restaurant,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+RESTAURANT PHO,RESTAURANT PHO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+RICKY'S ALL DAY,RICKY'S ALL DAY,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+RIVERSIDE INN,RIVERSIDE INN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+ROCK SALT RESTA,ROCK SALT RESTA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+ROSS BAY PUB,ROSS BAY PUB,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+ROUTE 14 SOOKE,ROUTE 14 SOOKE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+RUSKINS CAFE,RUSKINS CAFE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+RUTH & DEAN,RUTH & DEAN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SAFEWAY LIQUOR,SAFEWAY LIQUOR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SAIGON CHAR BOI,SAIGON CHAR BOI,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SAINT FRANK,SAINT FRANK,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SASQUATCH PIZZA,SASQUATCH PIZZA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SASSY'S FAMILY,SASSY'S FAMILY,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SAVEUR REST,SAVEUR REST,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SCIUE,SCIUE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SEOM RESTAU,SEOM RESTAU,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SERIOUS COFFEE,SERIOUS COFFEE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SHANGHAI CITY,SHANGHAI CITY,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SHINE CAFE,SHINE CAFE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SIDNEY COLD BEE,SIDNEY COLD BEE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SIX MILE PUB,SIX MILE PUB,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SKIP THE DISHES,SKIP THE DISHES,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SkipTheDishes,SkipTheDishes,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Sleepy Monk,Sleepy Monk,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SMALL GODS BREW,SMALL GODS BREW,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SMASHBURGER,SMASHBURGER,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SMITHS PUB,SMITHS PUB,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Smoky's,Smoky's,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SOBO RESTAURANT,SOBO RESTAURANT,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Sommets,Sommets,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SOPHIE'S COSMIC,SOPHIE'S COSMIC,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+South Coast Cookhouse,South Coast Cookhouse,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Sp Good Times,Sp Good Times,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SPECTRUM CATERING,SPECTRUM CATERING,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SPINNAKERS SPIR 1,SPINNAKERS SPIR 1,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SPITFIRE GRILL,SPITFIRE GRILL,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SPOONS DINER,SPOONS DINER,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Sport Chek,Sport Chek,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+ST. LOUIS BAR,ST. LOUIS BAR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+STARBUCKS,STARBUCKS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+STICKY WICKET,STICKY WICKET,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+STRATH ALE WINE,STRATH ALE WINE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+STRONG COFFEE,STRONG COFFEE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SUBWAY,SUBWAY,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SUGAR MARMALADE,SUGAR MARMALADE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SUSHI BELMONT,SUSHI BELMONT,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SUSHI K,SUSHI K,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SWANS PUB,SWANS PUB,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+SYMPHONY VINEYA,SYMPHONY VINEYA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Taco Del,Taco Del,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Taco Time,Taco Time,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+TAIWAN CAFE,TAIWAN CAFE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+TAKORI,TAKORI,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+TAPAS ON OAK,TAPAS ON OAK,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Taps Grill,Taps Grill,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+TARTAN TOQUE,TARTAN TOQUE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+TASTE OF TOKYO,TASTE OF TOKYO,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+TASTY INDIAN BI,TASTY INDIAN BI,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+TAVERNA DI BACC,TAVERNA DI BACC,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+TAVERNE ATLANTI,TAVERNE ATLANTI,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+TERIYAKI HOUSE SOOKE,TERIYAKI HOUSE SOOKE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+TGI FRIDAY'S OL,TGI FRIDAY'S OL,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+TGI FRIDAYS,TGI FRIDAYS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THAI BY JOE,THAI BY JOE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE BEAGLE PUB,THE BEAGLE PUB,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+The Canadian Br,The Canadian Br,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE CURRYER,THE CURRYER,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE DANDY BREWI,THE DANDY BREWI,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE DIAMOND RES,THE DIAMOND RES,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE FERNWOOD IN,THE FERNWOOD IN,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE FUEL BAR,THE FUEL BAR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE HEATLEY,THE HEATLEY,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE JOYCE ON,THE JOYCE ON,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE KEEFER BAR,THE KEEFER BAR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+The Keg,The Keg,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE LAKES,THE LAKES,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE LAKES RESTA,THE LAKES RESTA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+The Place,The Place,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE QUARTERWAY,THE QUARTERWAY,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE ROOST FARM,THE ROOST FARM,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+The Slice Bar,The Slice Bar,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+The Summit,The Summit,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE SURLY MERMA,THE SURLY MERMA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+THE VILLAGE RES,THE VILLAGE RES,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+TIM HORTON,TIM HORTON,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+TIM HORTONS,TIM HORTONS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Toronto Pho,Toronto Pho,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+UBER * EATS,UBER * EATS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+VAN RED CE,VAN RED CE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+VESSELL (OAK BA,VESSELL (OAK BA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+VESSELL LIQUOR,VESSELL LIQUOR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+VICTORIA SPIRIT,VICTORIA SPIRIT,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+VILLAGE BUTCHER,VILLAGE BUTCHER,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+VILLAGE FOOD,VILLAGE FOOD,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+VILLAGES PIZZA,VILLAGES PIZZA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+VINE ARTS WINE,VINE ARTS WINE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+WADDLING DOG PU,WADDLING DOG PU,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+WAI HEUNG RESTA,WAI HEUNG RESTA,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Wb Lethbrid,Wb Lethbrid,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+WENDY'S JANE,WENDY'S JANE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+WENDYS,WENDYS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+WESTERN FOODS,WESTERN FOODS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+WESTOAK RESTAURANT,WESTOAK RESTAURANT,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+WHEELIES MOTORC,WHEELIES MOTORC,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Whiskey Jacks,Whiskey Jacks,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+WHISTLE BUOY,WHISTLE BUOY,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+WIND CRIES MARY,WIND CRIES MARY,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Wine Cavern,Wine Cavern,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+WINE COUNTRY,WINE COUNTRY,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+WOK N ROLL,WOK N ROLL,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+WOK N ROLL REST,WOK N ROLL REST,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Wrap N Roll,Wrap N Roll,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+YATES LIQUOR EX,YATES LIQUOR EX,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+YUMMIES COFFEE,YUMMIES COFFEE,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+YVR CARL'S JR,YVR CARL'S JR,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+YWG PRAIRIE BIS,YWG PRAIRIE BIS,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Zagz Liquor,Zagz Liquor,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Zumiez,Zumiez,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+Edo Japan,Edo Japan,"July 3, 2025 6:25PM",Entertainment,420,,5,pending,kody
+ACE COURIER,ACE COURIER,"July 3, 2025 6:25PM",Freight & Courier,425,,,pending,kody
+DHL,DHL,"July 3, 2025 6:25PM",Freight & Courier,425,,,pending,kody
+FedEx,FedEx,"July 3, 2025 6:25PM",Freight & Courier,425,,,pending,kody
+Post,Post,"July 3, 2025 6:25PM",Freight & Courier,425,,,pending,kody
+Purolator Courier,Purolator Courier,"July 3, 2025 6:25PM",Freight & Courier,425,,,pending,kody
+ULINE,ULINE,"July 3, 2025 6:25PM",Freight & Courier,425,,,pending,kody
+UPS,UPS,"July 3, 2025 6:25PM",Freight & Courier,425,,,pending,kody
+VANLOAD COURIER SERVICES,VANLOAD COURIER SERVICES,"July 3, 2025 6:25PM",Freight & Courier,425,,,pending,kody
+A Farber Msp,A Farber Msp,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+Alberta Rls,Alberta Rls,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+Bc Lease Pmt Msp,Bc Lease Pmt Msp,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+ICBC,ICBC,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+Insurance,Insurance,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+INTACT INSURANCE,INTACT INSURANCE,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+Manulife,Manulife,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+Medical Services Plan,Medical Services Plan,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+MILNCO INSURANC,MILNCO INSURANC,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+OPTIOM INC,OPTIOM INC,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+Sun Life Insurance,Sun Life Insurance,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+Travel Insurance,Travel Insurance,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+Wawanesa Ins Ins,Wawanesa Ins Ins,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+Westland Insurance,Westland Insurance,"July 3, 2025 6:25PM",Insurance,433,,,pending,kody
+INTEREST CHARGE,INTEREST CHARGE,"July 3, 2025 6:25PM",Interest Expense,437,,,pending,kody
+INTEREST CHARGES,INTEREST CHARGES,"July 3, 2025 6:25PM",Interest Expense,437,,,pending,kody
+INTEREST REVERSAL,INTEREST REVERSAL,"July 3, 2025 6:25PM",Interest Expense,437,,,pending,kody
+Loan interest,Loan interest,"July 3, 2025 6:25PM",Interest Expense,437,,,pending,kody
+Overdraft Interest,Overdraft Interest,"July 3, 2025 6:25PM",Interest Expense,437,,,pending,kody
+OVERDRAFT INTEREST CHARGE,OVERDRAFT INTEREST CHARGE,"July 3, 2025 6:25PM",Interest Expense,437,,,pending,kody
+PURCHASE INTEREST,PURCHASE INTEREST,"July 3, 2025 6:25PM",Interest Expense,437,,,pending,kody
+RETAIL INTEREST,RETAIL INTEREST,"July 3, 2025 6:25PM",Interest Expense,437,,,pending,kody
+7 ELEVEN STORE,7 ELEVEN STORE,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+7-ELEVEN STORE,7-ELEVEN STORE,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+ADV PARKING,ADV PARKING,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Calgary Parking,Calgary Parking,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+CANADIAN TIRE,CANADIAN TIRE,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+CDN TIRE,CDN TIRE,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+CHEVRON,CHEVRON,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+CHV,CHV,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Circle K,Circle K,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+CircleK,CircleK,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+CITY OF VAN,CITY OF VAN,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+CITY OF VICTORIA PARKI,CITY OF VICTORIA PARKI,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+COSTCO GAS,COSTCO GAS,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Domo,Domo,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+DOMO GAS,DOMO GAS,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Enbridge Gas,Enbridge Gas,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+ESSO,ESSO,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+FTN TIRE,FTN TIRE,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Gale's Gas,Gale's Gas,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+GREAT CANADIAN OIL,GREAT CANADIAN OIL,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+HONK PARKING,HONK PARKING,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+HUSKY,HUSKY,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+IMPARK,IMPARK,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Irving,Irving,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+ISLAND BATTERIES INC,ISLAND BATTERIES INC,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+LORDCO AUTO,LORDCO AUTO,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+METROCARD,METROCARD,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+MIFUEL,MIFUEL,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+PAY PARKING STATION,PAY PARKING STATION,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+PENINSULA,PENINSULA,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Petro Canada,Petro Canada,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Petro-Canada,Petro-Canada,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Pilot Flying J,Pilot Flying J,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Precise Parkline,Precise Parkline,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+PRECISE PARKLINK INC,PRECISE PARKLINK INC,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+ROBBINS PARKING,ROBBINS PARKING,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Safeway Gas Bar,Safeway Gas Bar,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+SAVE ON GAS,SAVE ON GAS,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+SAVE ON GAS OLD,SAVE ON GAS OLD,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+seaway gas,seaway gas,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Shell,Shell,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Softwash,Softwash,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+SpeedWash,SpeedWash,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+STATION ROUGE,STATION ROUGE,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Suncor,Suncor,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+TORONTO PARKING,TORONTO PARKING,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+TSARTLIP PUMP,TSARTLIP PUMP,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+ULTRAMAR,ULTRAMAR,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+VINCI PARK,VINCI PARK,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Western Pride Car Wash,Western Pride Car Wash,"July 3, 2025 6:25PM",Motor Vehicle Expenses,449,,,pending,kody
+Amazon,Amazon,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Amzn Mktp,Amzn Mktp,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Amzn Mktp Ca,Amzn Mktp Ca,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Best Buy,Best Buy,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Costco Wholesale,Costco Wholesale,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Dollarama,Dollarama,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Enmax Qjh,Enmax Qjh,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Etsy,Etsy,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+FIRST DATA CORP,FIRST DATA CORP,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Great Canadian Superstore,Great Canadian Superstore,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Home Depot,Home Depot,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Home'wre Leth,Home'wre Leth,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+IKEA,IKEA,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Lowe's Lethbrid,Lowe's Lethbrid,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Mac's Convenience Store,Mac's Convenience Store,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+MemoryExpress,MemoryExpress,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Rona,Rona,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Safeway,Safeway,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Silla Designs,Silla Designs,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Target-,Target-,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+The Brick,The Brick,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+The Great Canadian,The Great Canadian,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+THE HOME DEPOT,THE HOME DEPOT,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Wal-Mart,Wal-Mart,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Walmart,Walmart,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Wayfair,Wayfair,"July 3, 2025 6:25PM",Office Expenses,453,,,pending,kody
+Chapters,Chapters,"July 3, 2025 6:25PM",Printing & Stationery,461,,,pending,kody
+Staples,Staples,"July 3, 2025 6:25PM",Printing & Stationery,461,,,pending,kody
+STICKER MULE,STICKER MULE,"July 3, 2025 6:25PM",Printing & Stationery,461,,,pending,kody
+Charlton Hill Pay,Charlton Hill Pay,"July 3, 2025 6:25PM",Repairs and Maintenance,473,,,pending,kody
+Home Hardware,Home Hardware,"July 3, 2025 6:25PM",Repairs and Maintenance,473,,,pending,kody
+Lethbridge Util Bpy,Lethbridge Util Bpy,"July 3, 2025 6:25PM",Repairs and Maintenance,473,,,pending,kody
+Lowes,Lowes,"July 3, 2025 6:25PM",Repairs and Maintenance,473,,,pending,kody
+RELIANCE HOME COMFORT,RELIANCE HOME COMFORT,"July 3, 2025 6:25PM",Repairs and Maintenance,473,,,pending,kody
+Source,Source,"July 3, 2025 6:25PM",Repairs and Maintenance,473,,,pending,kody
+worksafeBC,worksafeBC,"July 3, 2025 6:25PM",Wages and Salaries,477,,,pending,kody
+Zach,Zach,"July 3, 2025 6:25PM",Wages and Salaries,477,,,pending,kody
+Abc,Abc,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+ADOBE,ADOBE,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Adobe Systems,Adobe Systems,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Amazon Prime,Amazon Prime,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Apple,Apple,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+APPLE.COM,APPLE.COM,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Audible,Audible,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Audible CA,Audible CA,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Avid Technology,Avid Technology,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Canva,Canva,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+CHATGPT,CHATGPT,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+CLUBHOUSE,CLUBHOUSE,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Crave,Crave,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Dazn Limit,Dazn Limit,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Disney+,Disney+,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Dnh,Dnh,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+DOMAIN REG,DOMAIN REG,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+DOMAINREG,DOMAINREG,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Expressvpn,Expressvpn,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Fiverr,Fiverr,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Fubotv,Fubotv,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+GODADDY.COM,GODADDY.COM,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Google,Google,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Google Play Store,Google Play Store,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Intuit,Intuit,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Kindle Unltd,Kindle Unltd,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+LinkedIn,LinkedIn,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+LOOM,LOOM,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Microsoft,Microsoft,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+NameCheap,NameCheap,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Netflix,Netflix,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+ONLYFANS,ONLYFANS,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+OTTER.AI,OTTER.AI,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Prime Member,Prime Member,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Primevideo,Primevideo,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Spotify,Spotify,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Tsn,Tsn,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+WORDPRESS,WORDPRESS,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+WRITESONIC,WRITESONIC,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Youtube Prime,Youtube Prime,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Zoom,Zoom,"July 3, 2025 6:25PM",Subscriptions,485,,,pending,kody
+Bell,Bell,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+BELL CANADA,BELL CANADA,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+BELL MOBILITY,BELL MOBILITY,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+Bell one,Bell one,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+COGECO CONNEXION,COGECO CONNEXION,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+Eastlink,Eastlink,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+Fido,Fido,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+FIDO MOBILE,FIDO MOBILE,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+FREEDOM MOBILE,FREEDOM MOBILE,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+Koodo,Koodo,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+ROGERS,ROGERS,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+Shaw,Shaw,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+SHAW CABLESYSTEMS,SHAW CABLESYSTEMS,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+TELUS,TELUS,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+Virgin Mobile,Virgin Mobile,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+VIRGIN PLUS,VIRGIN PLUS,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+VODAFONE,VODAFONE,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+Vodaphone,Vodaphone,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+Xplornet,Xplornet,"July 3, 2025 6:25PM",Telephone & Internet,489,,,pending,kody
+Travelodge,Travelodge,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+VICTORIA TAXI,VICTORIA TAXI,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+CALGARY SWOOP,CALGARY SWOOP,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Marriott Hotels,Marriott Hotels,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+YELLOW CAB,YELLOW CAB,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Airbnb,Airbnb,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+UBER TRIP,UBER TRIP,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Delta Airlines,Delta Airlines,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Fairmont Hotels,Fairmont Hotels,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Blueline Taxi,Blueline Taxi,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Swan Taxi,Swan Taxi,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+WestJet,WestJet,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Delta Hotels,Delta Hotels,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+BLUEBIRD CABS,BLUEBIRD CABS,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Lyft,Lyft,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+SWOOP CALGARY,SWOOP CALGARY,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Uber,Uber,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+COMPASS ACCOUNT BURNABY,COMPASS ACCOUNT BURNABY,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Four Seasons,Four Seasons,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Gas King,Gas King,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+UBERTRIP,UBERTRIP,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+BCF - TSAWWASSE,BCF - TSAWWASSE,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+AIR CANADA,AIR CANADA,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+BCF,BCF,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+BCF-SWARTZ BAY,BCF-SWARTZ BAY,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Best Western,Best Western,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Booking.com,Booking.com,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+EASYJET,EASYJET,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Expedia,Expedia,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Hotels.com,Hotels.com,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+MARRIOTT,MARRIOTT,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+UBR* PENDING,UBR* PENDING,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+RYANAIR,RYANAIR,"July 3, 2025 6:25PM",Travel - National,493,,,pending,kody
+Calgary Airport,Calgary Airport,"July 3, 2025 6:25PM",Travel - International,494,,,pending,kody
+Delta Cad Direc,Delta Cad Direc,"July 3, 2025 6:25PM",Travel - International,494,,,pending,kody
+Delta Inte,Delta Inte,"July 3, 2025 6:25PM",Travel - International,494,,,pending,kody
+Doubletree,Doubletree,"July 3, 2025 6:25PM",Travel - International,494,,,pending,kody
+Hilton Bos,Hilton Bos,"July 3, 2025 6:25PM",Travel - International,494,,,pending,kody
+Hilton Hot,Hilton Hot,"July 3, 2025 6:25PM",Travel - International,494,,,pending,kody
+Hilton Rev,Hilton Rev,"July 3, 2025 6:25PM",Travel - International,494,,,pending,kody
+Hilton Was,Hilton Was,"July 3, 2025 6:25PM",Travel - International,494,,,pending,kody
+Homewood Suites,Homewood Suites,"July 3, 2025 6:25PM",Travel - International,494,,,pending,kody
+United,United,"July 3, 2025 6:25PM",Travel - International,494,,,pending,kody
+Loan payment,Loan payment,"July 3, 2025 6:25PM",Loan,900,,,pending,kody
+thank you payment,thank you payment,"July 3, 2025 6:25PM",Loan,900,,,pending,kody
+GC 9544-CASH WITHDRA,CASH WITHDRA,2025-07-03 20:33:53,Due To/From Shareholders,,,,pending,mehrab
+DURANT SESSIONS,DURANT SESSIONS,2025-07-03 20:33:39,Due To/From Shareholders,,,,pending,mehrab
+CAST & CREW ENT PAY,CAST & CREW ENT PAY,2025-07-03 20:33:02,Sales Revenue,,,,pending,mehrab
+CAESAR'S STEAK,CAESAR'S STEAK,2025-07-03 20:32:51,Entertainment,420,,5,pending,mehrab
+MCKILLOP INSURA,MCKILLOP INSURA,2025-07-03 18:32:07,Insurance,433,,,pending,mehrab
+# 860 PARTY CIT _M,PARTY CITY,2025-07-03 18:31:50,Office Expenses,453,,,pending,mehrab
+MINT SMARTWASH _F,MINT SMARTWASH,2025-07-03 18:31:35,Motor Vehicle Expenses,449,,,pending,mehrab
+WENDY'S SCENIC _M,WENDY'S ,2025-07-03 18:31:25,Entertainment,420,,5,pending,mehrab
+A W #1295 _M,A W ,2025-07-03 18:30:52,Entertainment,420,,5,pending,mehrab
+SAVE ON FOODS # _F,SAVE ON FOODS,2025-07-03 18:30:24,Office Expenses,453,,,pending,mehrab
+SHOPPERS DRUG M _F,SHOPPERS DRUG,2025-07-03 18:30:05,Office Expenses,453,,,pending,mehrab
+"403 - LD WEST L 9,034.89 9,149.81",LD WEST,2025-07-03 18:29:54,Office Expenses,453,,,pending,mehrab
+Debit InterestCAPITALISE ACT,CAPITALISE ACT,2025-07-03 17:28:13,Bank Fees,404,,,pending,mehrab
+LOC FeeCAPITALISE ACTIVITY F,LOC Fee,2025-07-03 17:28:04,Bank Fees,404,,,pending,mehrab
+VANCOUVER KARMA LOUNGE,VANCOUVER KARMA LOUNGE,2025-07-03 17:27:38,Entertainment,420,,5,pending,mehrab
+1199 Holdings Ltd.,1199 Holdings Ltd.,2025-07-03 17:27:26,Rent,,,,pending,mehrab
+IGNITIONPAY-Practice Ignitio,IGNITIONPAY-Practice Ignitio,2025-07-03 17:27:14,Sales Revenue,,,,pending,mehrab
+TST-Vesper,TST-Vesper,2025-07-03 17:27:08,Entertainment,420,,5,pending,mehrab

@@ -1,0 +1,20 @@
+﻿Date,Description,Payee,Category,Amount,Balance,Transaction Type
+2024-07-01,Opening Balance,,Transfer,0,8925.43,Credit
+2024-07-02,Client Payment - Invoice #1247,ABC Marketing LLC,Income,4500,13425.43,Credit
+2024-07-03,Office Rent,Downtown Office Complex,Business Expenses,-2200,11225.43,Debit
+2024-07-05,Software Subscription,Adobe Creative Suite,Business Expenses,-79.99,11145.44,Debit
+2024-07-05,Web Hosting,DigitalOcean,Business Expenses,-35,11110.44,Debit
+2024-07-08,Office Supplies,Staples,Business Expenses,-156.78,10953.66,Debit
+2024-07-09,E-Transfer,XYZ Corp,Income,2800,13753.66,Credit
+2024-07-10,Freelancer Payment,Jane Smith Design,Business Expenses,-850,12903.66,Debit
+2024-07-12,Business Internet,Comcast Business,Business Expenses,-149.99,12753.67,Debit
+2024-07-15,Client Payment - Invoice #1249,Tech Innovations Inc,Income,3200,15953.67,Credit
+2024-07-16,Marketing Expenses,Google Ads,Business Expenses,-450,15503.67,Debit
+2024-07-18,Equipment Purchase,Best Buy Business,Business Expenses,-1249.99,14253.68,Debit
+2024-07-19,Business Insurance,Progressive Commercial,Business Expenses,-287.5,13966.18,Debit
+2024-07-22,Client Payment - Invoice #1250,StartUp Solutions,Income,1900,15866.18,Credit
+2024-07-24,Accounting Software,QuickBooks,Business Expenses,-45,15821.18,Debit
+2024-07-25,Business Lunch,The Capital Grille,Business Expenses,-127.85,15693.33,Debit
+2024-07-28,Bank Fees,Bank of America,Fees,-25,15668.33,Debit
+2024-07-30,Client Payment - Invoice #1251,Global Tech Partners,Income,5200,20868.33,Credit
+2024-07-31,Interest Earned,Bank of America,Income,12.67,20880.99,Credit

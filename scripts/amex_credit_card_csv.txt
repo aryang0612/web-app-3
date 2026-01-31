@@ -1,0 +1,22 @@
+Date,Description,Payee,Category,Amount,Transaction Type,Reference Number
+2024-07-02,Online Shopping,Amazon,Shopping,156.78,Purchase,TX24070200001
+2024-07-03,Grocery Store,Trader Joe's,Food & Dining,67.45,Purchase,TX24070300002
+2024-07-05,Gas Station,76,Transportation,58.32,Purchase,TX24070500003
+2024-07-07,Restaurant,The Cheesecake Factory,Food & Dining,89.67,Purchase,TX24070700004
+2024-07-08,Subscription Service,Netflix,Entertainment,15.99,Purchase,TX24070800005
+2024-07-10,Clothing Store,Nordstrom,Shopping,234.50,Purchase,TX24071000006
+2024-07-12,Pharmacy,Walgreens,Healthcare,32.18,Purchase,TX24071200007
+2024-07-14,Coffee Shop,Blue Bottle Coffee,Food & Dining,8.75,Purchase,TX24071400008
+2024-07-15,Online Shopping,Best Buy,Electronics,567.99,Purchase,TX24071500009
+2024-07-17,Hotel,Marriott,Travel,289.00,Purchase,TX24071700010
+2024-07-18,Rental Car,Enterprise,Travel,125.47,Purchase,TX24071800011
+2024-07-19,Restaurant,Local Bistro,Food & Dining,76.23,Purchase,TX24071900012
+2024-07-20,Payment Received,American Express,Payment,-850.00,Payment,PY24072000001
+2024-07-22,Airline Ticket,Delta Airlines,Travel,387.50,Purchase,TX24072200013
+2024-07-24,Subscription Service,Spotify,Entertainment,9.99,Purchase,TX24072400014
+2024-07-25,Home Improvement,Home Depot,Home,198.76,Purchase,TX24072500015
+2024-07-27,Grocery Store,Whole Foods,Food & Dining,143.22,Purchase,TX24072700016
+2024-07-28,Online Shopping,Etsy,Shopping,45.30,Purchase,TX24072800017
+2024-07-29,Restaurant,Sushi Zen,Food & Dining,95.80,Purchase,TX24072900018
+2024-07-30,Gas Station,Shell,Transportation,62.15,Purchase,TX24073000019
+2024-07-31,Late Fee,American Express,Fees,25.00,Fee,FE24073100001

@@ -1,0 +1,12 @@
+﻿Date,Description,Payee,Category,Amount,Balance,Transaction Type
+2024-07-01,Opening Balance,,Transfer,0,15420.87,Credit
+2024-07-03,Transfer from Checking,Internal Transfer,Transfer,500,15920.87,Credit
+2024-07-05,Investment Transfer,Vanguard,Investment,-2000,13920.87,Debit
+2024-07-10,Automatic Savings,Wells Fargo,Transfer,250,14170.87,Credit
+2024-07-15,Emergency Fund Transfer,Internal Transfer,Transfer,300,14470.87,Credit
+2024-07-18,Online Transfer Out,Ally Bank,Transfer,-1500,12970.87,Debit
+2024-07-20,Interest Payment,Wells Fargo,Income,18.45,12989.32,Credit
+2024-07-22,Transfer from Checking,Internal Transfer,Transfer,800,13789.32,Credit
+2024-07-25,Investment Transfer,Fidelity,Investment,-1000,12789.32,Debit
+2024-07-28,Automatic Savings,Wells Fargo,Transfer,250,13039.32,Credit
+2024-07-31,Monthly Interest,Wells Fargo,Income,19.58,13058.9,Credit

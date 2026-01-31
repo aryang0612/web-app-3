@@ -1,0 +1,38 @@
+/* Place all @import rules at the top of the stylesheet */
+@import './variables.css';
+
+/* Fix for form elements styling */
+.supabase-auth-ui input[type="email"],
+.supabase-auth-ui input[type="password"],
+.supabase-auth-ui input[type="text"] {
+  margin-bottom: 16px;
+}
+
+/* Fix for form elements without associated labels */
+.supabase-auth-ui label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* Apply proper form field styles */
+.supabase-auth-ui .supabase-auth-ui_container form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Fix button accessibility */
+.supabase-auth-ui button {
+  cursor: pointer;
+}
+
+/* Add focus styles for accessibility */
+.supabase-auth-ui input:focus,
+.supabase-auth-ui button:focus {
+  outline: 2px solid #7c3aed;
+  outline-offset: 2px;
+}
+
+/* Fix for elements that might be missing labels */
+.supabase-auth-ui input[aria-label] {
+  margin-top: 8px;
+} 

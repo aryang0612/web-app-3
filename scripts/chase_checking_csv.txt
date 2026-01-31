@@ -1,0 +1,23 @@
+Date,Description,Payee,Category,Amount,Balance,Transaction Type
+2024-07-01,Opening Balance,,Transfer,0.00,2847.32,Credit
+2024-07-02,Direct Deposit - Salary,TechCorp Inc,Income,3250.00,6097.32,Credit
+2024-07-03,Rent Payment,Sunset Apartments,Housing,-1850.00,4247.32,Debit
+2024-07-03,Electric Bill,Pacific Gas & Electric,Utilities,-127.45,4119.87,Debit
+2024-07-05,Grocery Shopping,Whole Foods Market,Food & Dining,-89.23,4030.64,Debit
+2024-07-07,Gas Station,Shell,Transportation,-52.18,3978.46,Debit
+2024-07-08,Coffee Shop,Starbucks,Food & Dining,-6.75,3971.71,Debit
+2024-07-10,ATM Withdrawal,Chase ATM,Cash,-100.00,3871.71,Debit
+2024-07-12,Internet Service,Comcast,Utilities,-79.99,3791.72,Debit
+2024-07-14,Pharmacy,CVS Pharmacy,Healthcare,-24.87,3766.85,Debit
+2024-07-15,Restaurant,Olive Garden,Food & Dining,-67.34,3699.51,Debit
+2024-07-16,Direct Deposit - Salary,TechCorp Inc,Income,3250.00,6949.51,Credit
+2024-07-18,Phone Bill,Verizon,Utilities,-85.42,6864.09,Debit
+2024-07-19,Grocery Shopping,Safeway,Food & Dining,-156.78,6707.31,Debit
+2024-07-20,Movie Theater,AMC Theaters,Entertainment,-32.50,6674.81,Debit
+2024-07-22,Car Insurance,State Farm,Insurance,-165.00,6509.81,Debit
+2024-07-24,Gas Station,Chevron,Transportation,-48.92,6460.89,Debit
+2024-07-25,Online Shopping,Amazon,Shopping,-143.67,6317.22,Debit
+2024-07-27,Restaurant,Chipotle,Food & Dining,-12.85,6304.37,Debit
+2024-07-28,Gym Membership,Planet Fitness,Health & Fitness,-29.99,6274.38,Debit
+2024-07-30,ATM Withdrawal,Chase ATM,Cash,-80.00,6194.38,Debit
+2024-07-31,Interest Earned,Chase Bank,Income,2.14,6196.52,Credit

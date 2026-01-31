@@ -1,0 +1,265 @@
+:root {
+  /* Default theme colors - Light theme */
+  --theme-text-primary: #1e293b;
+  --theme-text-secondary: #64748b;
+  --theme-bg-primary: #ffffff;
+  --theme-bg-secondary: #f1f5f9;
+  --theme-border: #e2e8f0;
+  --theme-accent-primary: #7c3aed;
+  --theme-accent-secondary: #8b5cf6;
+  --theme-error: #dc2626;
+  --theme-success: #16a34a;
+  --theme-warning: #f59e0b;
+}
+
+/* Light Theme (default) */
+html.light {
+  --theme-text-primary: #1e293b !important;
+  --theme-text-secondary: #64748b !important;
+  --theme-bg-primary: #ffffff !important;
+  --theme-bg-secondary: #f1f5f9 !important;
+  --theme-border: #e2e8f0 !important;
+  --theme-accent-primary: #7c3aed !important;
+  --theme-accent-secondary: #8b5cf6 !important;
+  --theme-error: #dc2626 !important;
+  --theme-success: #16a34a !important;
+  --theme-warning: #f59e0b !important;
+}
+
+/* True Light Theme */
+html.true-light {
+  --theme-text-primary: #000000 !important;
+  --theme-text-secondary: #4a4a4a !important;
+  --theme-bg-primary: #ffffff !important;
+  --theme-bg-secondary: #fafafa !important;
+  --theme-border: #e5e5e5 !important;
+  --theme-accent-primary: #6366f1 !important;
+  --theme-accent-secondary: #818cf8 !important;
+  --theme-error: #dc2626 !important;
+  --theme-success: #16a34a !important;
+  --theme-warning: #f59e0b !important;
+}
+
+/* Light Blue Theme */
+html.light-blue {
+  --theme-text-primary: #0c4a6e !important;
+  --theme-text-secondary: #0369a1 !important;
+  --theme-bg-primary: #f0f9ff !important;
+  --theme-bg-secondary: #e0f2fe !important;
+  --theme-border: #bae6fd !important;
+  --theme-accent-primary: #0284c7 !important;
+  --theme-accent-secondary: #0ea5e9 !important;
+  --theme-error: #dc2626 !important;
+  --theme-success: #059669 !important;
+  --theme-warning: #d97706 !important;
+}
+
+/* Dark mode colors (backward compatibility) */
+html.dark {
+  --theme-text-primary: #f1f5f9 !important;
+  --theme-text-secondary: #94a3b8 !important;
+  --theme-bg-primary: #000000 !important;
+  --theme-bg-secondary: #111111 !important;
+  --theme-border: #333333 !important;
+  --theme-accent-primary: #8b5cf6 !important;
+  --theme-accent-secondary: #a78bfa !important;
+  --theme-error: #ef4444 !important;
+  --theme-success: #22c55e !important;
+  --theme-warning: #f59e0b !important;
+}
+
+/* True Dark Theme */
+html.true-dark {
+  --theme-text-primary: #ffffff !important;
+  --theme-text-secondary: #d1d5db !important;
+  --theme-bg-primary: #000000 !important;
+  --theme-bg-secondary: #0a0a0a !important;
+  --theme-border: #1f1f1f !important;
+  --theme-accent-primary: #a855f7 !important;
+  --theme-accent-secondary: #c084fc !important;
+  --theme-error: #ef4444 !important;
+  --theme-success: #22c55e !important;
+  --theme-warning: #f59e0b !important;
+}
+
+/* Dark Blue Theme */
+html.dark-blue {
+  --theme-text-primary: #e2e8f0 !important;
+  --theme-text-secondary: #cbd5e1 !important;
+  --theme-bg-primary: #0f172a !important;
+  --theme-bg-secondary: #1e293b !important;
+  --theme-border: #334155 !important;
+  --theme-accent-primary: #60a5fa !important;
+  --theme-accent-secondary: #93c5fd !important;
+  --theme-error: #f87171 !important;
+  --theme-success: #34d399 !important;
+  --theme-warning: #fbbf24 !important;
+}
+
+/* Warm Gray Theme */
+html.warm-gray {
+  --theme-text-primary: #292524 !important;
+  --theme-text-secondary: #57534e !important;
+  --theme-bg-primary: #fafaf9 !important;
+  --theme-bg-secondary: #f5f5f4 !important;
+  --theme-border: #e7e5e4 !important;
+  --theme-accent-primary: #ea580c !important;
+  --theme-accent-secondary: #fb7c28 !important;
+  --theme-error: #dc2626 !important;
+  --theme-success: #16a34a !important;
+  --theme-warning: #f59e0b !important;
+}
+
+/* Cool Gray Theme */
+html.cool-gray {
+  --theme-text-primary: #0f172a !important;
+  --theme-text-secondary: #334155 !important;
+  --theme-bg-primary: #f8fafc !important;
+  --theme-bg-secondary: #f1f5f9 !important;
+  --theme-border: #e2e8f0 !important;
+  --theme-accent-primary: #3b82f6 !important;
+  --theme-accent-secondary: #60a5fa !important;
+  --theme-error: #dc2626 !important;
+  --theme-success: #16a34a !important;
+  --theme-warning: #f59e0b !important;
+}
+
+/* Slate Theme */
+html.slate {
+  --theme-text-primary: #334155 !important;
+  --theme-text-secondary: #64748b !important;
+  --theme-bg-primary: #f8fafc !important;
+  --theme-bg-secondary: #e2e8f0 !important;
+  --theme-border: #cbd5e1 !important;
+  --theme-accent-primary: #64748b !important;
+  --theme-accent-secondary: #94a3b8 !important;
+  --theme-error: #dc2626 !important;
+  --theme-success: #16a34a !important;
+  --theme-warning: #f59e0b !important;
+}
+
+/* Rose Theme */
+html.rose {
+  --theme-text-primary: #881337 !important;
+  --theme-text-secondary: #be185d !important;
+  --theme-bg-primary: #fdf2f8 !important;
+  --theme-bg-secondary: #fce7f3 !important;
+  --theme-border: #f9a8d4 !important;
+  --theme-accent-primary: #e11d48 !important;
+  --theme-accent-secondary: #f43f5e !important;
+  --theme-error: #dc2626 !important;
+  --theme-success: #16a34a !important;
+  --theme-warning: #f59e0b !important;
+}
+
+/* Amber Theme */
+html.amber {
+  --theme-text-primary: #92400e !important;
+  --theme-text-secondary: #b45309 !important;
+  --theme-bg-primary: #fffbeb !important;
+  --theme-bg-secondary: #fef3c7 !important;
+  --theme-border: #fed7aa !important;
+  --theme-accent-primary: #f59e0b !important;
+  --theme-accent-secondary: #fbbf24 !important;
+  --theme-error: #dc2626 !important;
+  --theme-success: #16a34a !important;
+  --theme-warning: #ea580c !important;
+}
+
+/* Emerald Theme */
+html.emerald {
+  --theme-text-primary: #064e3b !important;
+  --theme-text-secondary: #065f46 !important;
+  --theme-bg-primary: #ecfdf5 !important;
+  --theme-bg-secondary: #d1fae5 !important;
+  --theme-border: #a7f3d0 !important;
+  --theme-accent-primary: #10b981 !important;
+  --theme-accent-secondary: #34d399 !important;
+  --theme-error: #dc2626 !important;
+  --theme-success: #059669 !important;
+  --theme-warning: #f59e0b !important;
+}
+
+/* Sunset Theme */
+html.sunset {
+  --theme-text-primary: #9a3412 !important;
+  --theme-text-secondary: #c2410c !important;
+  --theme-bg-primary: #fff7ed !important;
+  --theme-bg-secondary: #fed7aa !important;
+  --theme-border: #fdba74 !important;
+  --theme-accent-primary: #ea580c !important;
+  --theme-accent-secondary: #fb7c28 !important;
+  --theme-error: #dc2626 !important;
+  --theme-success: #16a34a !important;
+  --theme-warning: #f59e0b !important;
+}
+
+/* Ocean Theme */
+html.ocean {
+  --theme-text-primary: #134e4a !important;
+  --theme-text-secondary: #155e75 !important;
+  --theme-bg-primary: #f0fdfa !important;
+  --theme-bg-secondary: #ccfbf1 !important;
+  --theme-border: #99f6e4 !important;
+  --theme-accent-primary: #14b8a6 !important;
+  --theme-accent-secondary: #5eead4 !important;
+  --theme-error: #dc2626 !important;
+  --theme-success: #059669 !important;
+  --theme-warning: #f59e0b !important;
+}
+
+/* Midnight Theme */
+html.midnight {
+  --theme-text-primary: #e2e8f0 !important;
+  --theme-text-secondary: #cbd5e1 !important;
+  --theme-bg-primary: #0c1221 !important;
+  --theme-bg-secondary: #1e293b !important;
+  --theme-border: #334155 !important;
+  --theme-accent-primary: #3b82f6 !important;
+  --theme-accent-secondary: #60a5fa !important;
+  --theme-error: #ef4444 !important;
+  --theme-success: #22c55e !important;
+  --theme-warning: #fbbf24 !important;
+}
+
+/* Arctic Theme */
+html.arctic {
+  --theme-text-primary: #e0f2fe !important;
+  --theme-text-secondary: #bae6fd !important;
+  --theme-bg-primary: #0f1419 !important;
+  --theme-bg-secondary: #1e2832 !important;
+  --theme-border: #334155 !important;
+  --theme-accent-primary: #0ea5e9 !important;
+  --theme-accent-secondary: #38bdf8 !important;
+  --theme-error: #ef4444 !important;
+  --theme-success: #22c55e !important;
+  --theme-warning: #fbbf24 !important;
+}
+
+/* Forest Theme */
+html.forest {
+  --theme-text-primary: #dcfce7 !important;
+  --theme-text-secondary: #bbf7d0 !important;
+  --theme-bg-primary: #0f1b0f !important;
+  --theme-bg-secondary: #1a2e1a !important;
+  --theme-border: #166534 !important;
+  --theme-accent-primary: #22c55e !important;
+  --theme-accent-secondary: #4ade80 !important;
+  --theme-error: #ef4444 !important;
+  --theme-success: #16a34a !important;
+  --theme-warning: #fbbf24 !important;
+}
+
+/* High Contrast Theme */
+html.high-contrast {
+  --theme-text-primary: #000000 !important;
+  --theme-text-secondary: #333333 !important;
+  --theme-bg-primary: #ffffff !important;
+  --theme-bg-secondary: #f5f5f5 !important;
+  --theme-border: #000000 !important;
+  --theme-accent-primary: #0000ff !important;
+  --theme-accent-secondary: #0066cc !important;
+  --theme-error: #ff0000 !important;
+  --theme-success: #008000 !important;
+  --theme-warning: #ff8800 !important;
+} 
