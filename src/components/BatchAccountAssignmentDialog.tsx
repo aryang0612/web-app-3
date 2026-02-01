@@ -65,51 +65,52 @@ export default function BatchAccountAssignmentDialog({
   const { user } = useAuth();
   const [accounts, setAccounts] = useState<Account[]>([]);
   const [isLoading, setIsLoading] = useState(false);
+  const [isAssigning, setIsAssigning] = useState(false);
   const [assignments, setAssignments] = useState<{ [fileGroupId: string]: { accountId: string; accountName: string } }>({});
   const [expandedFile, setExpandedFile] = useState<string | null>(null);
 
-  // Mock accounts that match the CSV bank names
+  // Use the same 4 accounts as the dashboard
   const mockAccounts: Account[] = [
     {
-      id: 'chase-checking-account',
-      name: 'Chase Checking Account',
+      id: 'acc-rbc-001',
+      name: 'Business Chequing',
       type: 'checking',
-      bankName: 'Chase Bank',
-      accountNumber: '****1234',
-      description: 'Primary checking account',
+      bankName: 'RBC',
+      accountNumber: '1234',
+      description: 'Business chequing account',
       isActive: true,
       createdAt: '2024-01-01',
       updatedAt: '2024-01-01'
     },
     {
-      id: 'wells-fargo-savings',
-      name: 'Wells Fargo Savings',
+      id: 'acc-td-001',
+      name: 'Business Savings',
       type: 'savings',
-      bankName: 'Wells Fargo',
-      accountNumber: '****5678',
-      description: 'High-yield savings account',
+      bankName: 'TD Canada Trust',
+      accountNumber: '5678',
+      description: 'Business savings account',
       isActive: true,
       createdAt: '2024-01-01',
       updatedAt: '2024-01-01'
     },
     {
-      id: 'bofa-business',
-      name: 'Bank of America Business',
-      type: 'checking',
-      bankName: 'Bank of America',
-      accountNumber: '****9012',
-      description: 'Business checking account',
-      isActive: true,
-      createdAt: '2024-01-01',
-      updatedAt: '2024-01-01'
-    },
-    {
-      id: 'amex-credit-card',
-      name: 'American Express Credit Card',
+      id: 'acc-cc-001',
+      name: 'Business Credit Card',
       type: 'credit_card',
-      bankName: 'American Express',
-      accountNumber: '****3456',
-      description: 'Premium credit card',
+      bankName: 'RBC',
+      accountNumber: '9012',
+      description: 'RBC business credit card',
+      isActive: true,
+      createdAt: '2024-01-01',
+      updatedAt: '2024-01-01'
+    },
+    {
+      id: 'acc-cc-002',
+      name: 'Business Credit Card',
+      type: 'credit_card',
+      bankName: 'TD Canada Trust',
+      accountNumber: '3456',
+      description: 'TD business credit card',
       isActive: true,
       createdAt: '2024-01-01',
       updatedAt: '2024-01-01'
@@ -122,6 +123,11 @@ export default function BatchAccountAssignmentDialog({
       // Use mock accounts instead of loading from database
       setAccounts(mockAccounts);
       setIsLoading(false);
+    } else {
+      // Reset state when dialog closes
+      setAssignments({});
+      setExpandedFile(null);
+      setIsAssigning(false);
     }
   }, [isOpen]);
 
@@ -132,7 +138,12 @@ export default function BatchAccountAssignmentDialog({
     }));
   };
 
-  const handleAssignAll = () => {
+  const handleAssignAll = async () => {
+    setIsAssigning(true);
+    
+    // 1 second delay before assigning
+    await new Promise(resolve => setTimeout(resolve, 1000));
+    
     const assignmentArray = Object.entries(assignments).map(([fileGroupId, assignment]) => ({
       fileGroupId,
       accountId: assignment.accountId,
@@ -140,6 +151,7 @@ export default function BatchAccountAssignmentDialog({
     }));
     
     onAccountsAssigned(assignmentArray);
+    setIsAssigning(false);
   };
 
   const getAccountIcon = (type: string) => {
@@ -155,7 +167,7 @@ export default function BatchAccountAssignmentDialog({
     switch (type) {
       case 'checking': return 'bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300';
       case 'savings': return 'bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300';
-      case 'credit_card': return 'bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-300';
+      case 'credit_card': return 'bg-teal-100 text-green-800 dark:bg-teal-900/30 dark:text-green-300';
       default: return 'bg-gray-100 text-gray-700 dark:bg-black/30 dark:text-gray-300';
     }
   };
@@ -190,7 +202,7 @@ export default function BatchAccountAssignmentDialog({
         <div className="p-8 border-b border-gray-200/60 dark:border-gray-700/60">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-4">
-              <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-blue-600 rounded-2xl flex items-center justify-center shadow-lg">
+              <div className="w-12 h-12 bg-gradient-to-br from-teal-500 to-teal-600 rounded-2xl flex items-center justify-center shadow-lg">
                 <FileText className="w-6 h-6 text-white" />
               </div>
               <div>
@@ -220,7 +232,7 @@ export default function BatchAccountAssignmentDialog({
                 <div className="p-6 bg-white/80 dark:bg-black/80 backdrop-blur-sm">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center space-x-4">
-                      <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-2xl flex items-center justify-center shadow-lg">
+                      <div className="w-12 h-12 bg-gradient-to-br from-teal-500 to-teal-600 rounded-2xl flex items-center justify-center shadow-lg">
                         <span className="text-white font-bold text-sm">{index + 1}</span>
                       </div>
                       <div>
@@ -260,14 +272,14 @@ export default function BatchAccountAssignmentDialog({
                           onClick={() => handleAccountSelect(group.id, account.id, account.name)}
                           className={`p-5 text-left rounded-2xl border-2 transition-all duration-300 group hover:shadow-xl transform hover:scale-[1.02] ${
                             assignments[group.id]?.accountId === account.id
-                              ? 'border-purple-500 bg-purple-50/80 dark:bg-purple-900/20 shadow-xl scale-105'
-                              : 'border-gray-200/60 dark:border-gray-700/60 hover:border-purple-300/80 dark:hover:border-purple-600/80 bg-white/50 dark:bg-gray-800/50'
+                              ? 'border-teal-500 bg-teal-50/80 dark:bg-teal-900/20 shadow-xl scale-105'
+                              : 'border-gray-200/60 dark:border-gray-700/60 hover:border-teal-300/80 dark:hover:border-teal-600/80 bg-white/50 dark:bg-gray-800/50'
                           }`}
                         >
                           <div className="flex items-center space-x-4">
                             <div className={`p-3 rounded-xl transition-all duration-300 ${
                               assignments[group.id]?.accountId === account.id
-                                ? 'bg-purple-100 dark:bg-purple-900/30 scale-110'
+                                ? 'bg-teal-100 dark:bg-teal-900/30 scale-110'
                                 : 'bg-gray-100 dark:bg-gray-800'
                             }`}>
                             {getAccountIcon(account.type)}
@@ -365,8 +377,8 @@ export default function BatchAccountAssignmentDialog({
               </button>
               <button
                 onClick={handleAssignAll}
-                disabled={!allFilesAssigned}
-                className="px-8 py-4 text-white rounded-xl disabled:from-gray-400 disabled:to-gray-500 disabled:cursor-not-allowed transition-all duration-300 font-bold shadow-lg hover:shadow-xl transform hover:scale-105 active:scale-95 disabled:transform-none"
+                disabled={!allFilesAssigned || isAssigning}
+                className="px-8 py-4 text-white rounded-xl disabled:from-gray-400 disabled:to-gray-500 disabled:cursor-not-allowed transition-all duration-300 font-bold shadow-lg hover:shadow-xl transform hover:scale-105 active:scale-95 disabled:transform-none flex items-center gap-2"
                 style={{ 
                   background: 'linear-gradient(to right, #c084fc, #a855f7)', 
                   backgroundImage: 'linear-gradient(to right, #c084fc, #a855f7)' 
@@ -384,7 +396,17 @@ export default function BatchAccountAssignmentDialog({
                   }
                 }}
               >
-                Assign All Accounts
+                {isAssigning ? (
+                  <>
+                    <div className="relative w-5 h-5">
+                      <div className="absolute inset-0 border-2 border-white/30 rounded-full"></div>
+                      <div className="absolute inset-0 border-2 border-transparent border-t-white rounded-full animate-spin"></div>
+                    </div>
+                    Assigning...
+                  </>
+                ) : (
+                  'Assign All Accounts'
+                )}
               </button>
             </div>
           </div>

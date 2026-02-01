@@ -697,10 +697,10 @@ export default function FileUpload({ onFileProcessed, onError, disabled, aiModeE
         onDragLeave={handleDragLeave}
         className={`group relative border-2 border-dashed rounded-2xl px-6 py-8 text-center transition-all duration-300 ease-in-out transform ${
           isDragOver
-            ? 'border-purple-400 bg-purple-50/50 dark:border-purple-400 dark:bg-purple-900/20 scale-[1.02] shadow-xl shadow-purple-500/25'
+            ? 'border-teal-400 bg-teal-50/50 dark:border-teal-400 dark:bg-teal-900/20 scale-[1.02] shadow-xl shadow-teal-500/25'
             : isProcessing
-            ? 'border-purple-300 bg-purple-50/30 dark:border-purple-500 dark:bg-purple-900/10 shadow-lg shadow-purple-500/20'
-            : 'border-gray-300 dark:border-gray-600 bg-white dark:bg-[#1e1e1e] hover:border-purple-300 dark:hover:border-purple-500 hover:bg-purple-50/20 dark:hover:bg-purple-900/10 hover:scale-[1.01] shadow-xl dark:shadow-black/20'
+            ? 'border-teal-300 bg-teal-50/30 dark:border-teal-500 dark:bg-teal-900/10 shadow-lg shadow-teal-500/20'
+            : 'border-gray-300 dark:border-gray-600 bg-white dark:bg-[#1e1e1e] hover:border-teal-300 dark:hover:border-teal-500 hover:bg-teal-50/20 dark:hover:bg-teal-900/10 hover:scale-[1.01] shadow-xl dark:shadow-black/20'
         } ${disabled ? 'opacity-50 cursor-not-allowed' : 'cursor-pointer'} backdrop-blur-sm`}
       >
         <input

@@ -105,7 +105,7 @@ const PAYEE_CLIENTS: PayeeClient[] = [
     photo: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face',
     industry: 'Technology',
     transactionCount: 47,
-    email: 'bryan@techcorp.com',
+    email: 'bryan@waterworks.com',
     phone: '+1 (555) 123-4567'
   },
   {
@@ -1893,7 +1893,7 @@ export default function TransactionTable({ className = '', transactions: propTra
     if (!dwWeldingTransaction) {
       const dwWeldingTransaction = {
         id: 'tx-wells-001',
-        date: '2024-07-30',
+        date: '2026-01-20',
         description: 'TO DW WELDING 07/30',
         payee: 'Unknown',
         category: '404 - Bank Fees',

@@ -43,14 +43,14 @@ export const useProfile = () => {
   const fetchProfile = useCallback(async () => {
     // Hard coded profile data for this branch
     const hardcodedProfile: UserProfile = {
-      id: 'tina-macintosh-user',
-      name: 'Tina MacIntosh',
-      full_name: 'Tina MacIntosh',
-      email: 'tina@rpfaccounting.com',
-      businessName: 'RPF Accounting',
-      profilePicture: '/assets/tina-macintosh.png',
+      id: 'luke-waterworks-user',
+      name: 'Luke',
+      full_name: 'Luke',
+      email: 'luke@waterworks.ca',
+      businessName: 'Water Works',
+      profilePicture: '/headshot.png',
       province: 'Ontario',
-      org_id: 'rpf-accounting-org',
+      org_id: 'waterworks-org',
       status: 'active',
       createdAt: new Date().toISOString(),
       updatedAt: new Date().toISOString()
@@ -156,14 +156,14 @@ export const useProfile = () => {
   const updateProfile = useCallback(async (updates: Partial<UserProfile>) => {
     // Hard coded profile data for this branch - just return the same hardcoded profile
     const hardcodedProfile: UserProfile = {
-      id: 'tina-macintosh-user',
-      name: 'Tina MacIntosh',
-      full_name: 'Tina MacIntosh',
-      email: 'tina@rpfaccounting.com',
-      businessName: 'RPF Accounting',
-      profilePicture: '/assets/tina-macintosh.png',
+      id: 'luke-waterworks-user',
+      name: 'Luke',
+      full_name: 'Luke',
+      email: 'luke@waterworks.ca',
+      businessName: 'Water Works',
+      profilePicture: '/headshot.png',
       province: 'Ontario',
-      org_id: 'rpf-accounting-org',
+      org_id: 'waterworks-org',
       status: 'active',
       createdAt: new Date().toISOString(),
       updatedAt: new Date().toISOString(),
@@ -238,14 +238,14 @@ export const useProfile = () => {
     const loadProfile = async () => {
       // Hard coded profile data for this branch
           const hardcodedProfile: UserProfile = {
-      id: 'tina-macintosh-user',
-      name: 'Tina MacIntosh',
-      full_name: 'Tina MacIntosh',
-      email: 'tina@rpfaccounting.com',
-      businessName: 'RPF Accounting',
-      profilePicture: '/assets/tina-macintosh.png',
+      id: 'luke-waterworks-user',
+      name: 'Luke',
+      full_name: 'Luke',
+      email: 'luke@waterworks.ca',
+      businessName: 'Water Works',
+      profilePicture: '/headshot.png',
       province: 'Ontario',
-      org_id: 'rpf-accounting-org',
+      org_id: 'waterworks-org',
       status: 'active',
       createdAt: new Date().toISOString(),
       updatedAt: new Date().toISOString()

@@ -244,9 +244,9 @@ const TasksAndActions: React.FC<TasksAndActionsProps> = ({ className = "" }) => 
   const [tasks, setTasks] = useState<Task[]>([
     {
       id: '1',
-              title: 'Review Brosler Consulting client files',
-      description: 'Complete monthly reconciliation for accounting client portfolio',
-      dueDate: 'Mar 16, 2024',
+      title: 'Reconcile December water meter readings',
+      description: 'Match December meter readings with billing records for commercial clients',
+      dueDate: 'Feb 2, 2026',
       priority: 'high',
       completed: false,
       category: 'Reconciliation',
@@ -254,52 +254,82 @@ const TasksAndActions: React.FC<TasksAndActionsProps> = ({ className = "" }) => 
     },
     {
       id: '2',
-      title: 'Process Sparx Motors service invoices',
-      description: 'Categorize 156 pending transactions from automotive service operations',
-      dueDate: 'Mar 18, 2024',
+      title: 'Categorize equipment purchases from Home Depot',
+      description: 'Process and categorize all equipment purchases - pipes, fittings, tools (OVERDUE)',
+      dueDate: 'Jan 28, 2026',
       priority: 'high',
-      completed: false,
-      category: 'Processing',
-      expanded: false
-    },
-    {
-      id: '3',
-      title: 'Prepare Westport Estates quarterly report',
-      description: 'Generate P&L and cash flow statements for luxury real estate portfolio',
-      dueDate: 'Mar 20, 2024',
-      priority: 'medium',
-      completed: false,
-      category: 'Reporting',
-      expanded: false
-    },
-    {
-      id: '4',
-      title: 'Update Sangeetic revenue categorization',
-      description: 'Review and update keyword mappings for streaming revenue transactions',
-      dueDate: 'Mar 22, 2024',
-      priority: 'medium',
       completed: false,
       category: 'Categorization',
       expanded: false
     },
     {
-      id: '5',
-      title: 'Follow up with Haircuts by Fred',
-      description: 'Request missing POS transaction data for February 2024',
-      dueDate: 'Mar 19, 2024',
-      priority: 'low',
+      id: '3',
+      title: 'Review commercial client invoices for Q4',
+      description: 'Review and approve all Q4 invoices for City contracts and large commercial jobs',
+      dueDate: 'Feb 5, 2026',
+      priority: 'medium',
       completed: false,
-      category: 'Client Follow-up',
+      category: 'Review',
+      expanded: false
+    },
+    {
+      id: '4',
+      title: 'Prepare HST filing for January 31st',
+      description: 'Compile all HST documentation and prepare quarterly filing (HIGH PRIORITY)',
+      dueDate: 'Jan 31, 2026',
+      priority: 'high',
+      completed: false,
+      category: 'Tax Filing',
+      expanded: false
+    },
+    {
+      id: '5',
+      title: 'Match truck fuel receipts to expense accounts',
+      description: 'Reconcile all fuel receipts from field trucks to proper expense categories',
+      dueDate: 'Feb 7, 2026',
+      priority: 'medium',
+      completed: false,
+      category: 'Reconciliation',
       expanded: false
     },
     {
       id: '6',
-      title: 'Complete Aldenaire month-end',
-      description: 'Finalize commission income and office expense reconciliation',
-      dueDate: 'Mar 15, 2024',
+      title: 'Follow up on outstanding invoice - City of London contract',
+      description: '$15,000 invoice for water main repair project - 45 days overdue (URGENT)',
+      dueDate: 'Dec 15, 2025',
       priority: 'high',
-      completed: true,
-      category: 'Month-end',
+      completed: false,
+      category: 'Collections',
+      expanded: false
+    },
+    {
+      id: '7',
+      title: 'Categorize winter equipment purchases - salt, plows',
+      description: 'Process winter maintenance equipment purchases for proper tax categorization',
+      dueDate: 'Feb 10, 2026',
+      priority: 'low',
+      completed: false,
+      category: 'Categorization',
+      expanded: false
+    },
+    {
+      id: '8',
+      title: 'Update depreciation schedule for new backhoe',
+      description: 'Add new CAT backhoe to depreciation schedule and calculate CCA',
+      dueDate: 'Feb 6, 2026',
+      priority: 'medium',
+      completed: false,
+      category: 'Accounting',
+      expanded: false
+    },
+    {
+      id: '9',
+      title: 'Reconcile petty cash for field crew expenses',
+      description: 'Monthly reconciliation of petty cash used by field crews for small purchases',
+      dueDate: 'Feb 28, 2026',
+      priority: 'low',
+      completed: false,
+      category: 'Monthly Tasks',
       expanded: false
     }
   ]);

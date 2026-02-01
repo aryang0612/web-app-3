@@ -393,7 +393,7 @@ export default function Dashboard() {
 
       transactions.push({
         id: `tx-${Date.now()}-${i}`,
-        date: new Date(Date.now() - Math.random() * 30 * 24 * 60 * 60 * 1000).toISOString().split('T')[0],
+        date: new Date(2026, 0, 1 + Math.floor(Math.random() * 31)).toISOString().split('T')[0],
         description: realisticDescriptions[descriptionIndex],
         originalDescription: realisticDescriptions[descriptionIndex],
         amount: amount,
@@ -932,7 +932,7 @@ export default function Dashboard() {
   };
 
   const proceedToExport = () => {
-    window.location.href = 'https://beta.ledgrly.ai/export-dashboard';
+    router.push('/export-dashboard');
   };
 
   const handleNewFile = () => {
@@ -1285,16 +1285,16 @@ export default function Dashboard() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.5 }}
                 whileHover={{ y: -2, boxShadow: "0 10px 25px -5px rgba(0, 0, 0, 0.1)" }}
-                className="bg-zinc-100 dark:bg-zinc-800 border-l-4 border-purple-400 dark:border-purple-500 rounded-lg p-4 max-w-md mx-auto transition-all duration-300 shadow-sm hover:shadow-md"
+                className="bg-zinc-100 dark:bg-zinc-800 border-l-4 border-teal-400 dark:border-teal-500 rounded-lg p-4 max-w-md mx-auto transition-all duration-300 shadow-sm hover:shadow-md"
               >
                 <div className="flex items-start gap-3">
-                  <div className="w-5 h-5 bg-purple-100 dark:bg-purple-900/30 rounded flex items-center justify-center mt-0.5">
-                    <svg className="w-3 h-3 text-purple-600 dark:text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <div className="w-5 h-5 bg-teal-100 dark:bg-teal-900/30 rounded flex items-center justify-center mt-0.5">
+                    <svg className="w-3 h-3 text-teal-600 dark:text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                     </svg>
                   </div>
                   <div>
-                    <p className="text-sm text-zinc-800 dark:text-zinc-200 font-medium">
+                    <p className="text-sm text-zinc-800 dark:text-zinc-200 font-light">
                   <strong>Tip:</strong> Use the client dropdown in the navigation bar to select which client you're working with.
                 </p>
               </div>
@@ -1381,28 +1381,28 @@ export default function Dashboard() {
                 ].map((step, index) => (
                   <div key={step.id} className="flex items-center">
                     <div className={`flex items-center space-x-4 ${
-                      currentStep === step.id ? 'text-purple-700 dark:text-purple-300' : 
+                      currentStep === step.id ? 'text-green-800 dark:text-green-300' : 
                       index < ['upload', 'review', 'export'].indexOf(currentStep) ? 'text-slate-600 dark:text-gray-400' : 
                       'text-slate-400 dark:text-gray-500'
                     }`}>
-                      <div className={`relative w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-2xl sm:rounded-3xl flex items-center justify-center text-lg sm:text-xl font-medium transition-all duration-500 ${
-                        currentStep === step.id ? 'bg-gradient-to-br from-purple-600 to-purple-700 text-white shadow-2xl shadow-purple-500/30 scale-110' : 
-                        index < ['upload', 'review', 'export'].indexOf(currentStep) ? 'bg-purple-50 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 border-2 border-purple-200 dark:border-purple-600/30 shadow-lg' : 
+                      <div className={`relative w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-2xl sm:rounded-3xl flex items-center justify-center text-lg sm:text-xl font-light transition-all duration-500 ${
+                        currentStep === step.id ? 'bg-gradient-to-br from-teal-400 to-teal-500 text-green-800 shadow-2xl shadow-teal-500/30 scale-110' : 
+                        index < ['upload', 'review', 'export'].indexOf(currentStep) ? 'bg-teal-50 dark:bg-teal-900/30 text-teal-600 dark:text-teal-400 border-2 border-teal-200 dark:border-teal-600/30 shadow-lg' : 
                         'bg-slate-50 dark:bg-gray-700 text-slate-400 dark:text-gray-500 border-2 border-slate-200 dark:border-gray-600 shadow-md'
                       }`}>
                         <step.icon.icon className={step.icon.className} />
                         {currentStep === step.id && (
-                          <div className="absolute -inset-2 bg-gradient-to-br from-purple-600 to-purple-700 rounded-3xl blur-lg opacity-20 animate-pulse"></div>
+                          <div className="absolute -inset-2 bg-gradient-to-br from-teal-400 to-teal-500 rounded-3xl blur-lg opacity-20 animate-pulse"></div>
                         )}
                       </div>
                       <div className="hidden sm:block text-center">
-                        <div className="font-bold text-sm sm:text-base">{step.label}</div>
+                        <div className="font-light text-sm sm:text-base">{step.label}</div>
                         <div className="text-xs sm:text-sm text-slate-500 mt-1">{step.desc}</div>
                       </div>
                     </div>
                     {index < 2 && (
                       <div className={`w-12 sm:w-16 lg:w-24 h-1 mx-2 sm:mx-4 lg:mx-8 rounded-full transition-all duration-500 ${
-                        index < ['upload', 'review', 'export'].indexOf(currentStep) ? 'bg-gradient-to-r from-purple-500 to-purple-600 shadow-lg shadow-purple-500/30' : 'bg-slate-200'
+                        index < ['upload', 'review', 'export'].indexOf(currentStep) ? 'bg-gradient-to-r from-teal-400 to-teal-500 shadow-lg shadow-teal-500/30' : 'bg-slate-200'
                       }`} />
                     )}
                   </div>
@@ -1429,8 +1429,8 @@ export default function Dashboard() {
             <div className="bg-white/95 dark:bg-black/95 backdrop-blur-sm rounded-2xl p-6 sm:p-8 lg:p-12 border border-slate-200/60 dark:border-gray-700/60 shadow-xl shadow-slate-500/10 dark:shadow-black/20">
               <div className="flex items-center justify-center">
                 <div className="text-center">
-                  <div className="animate-spin w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 border-4 border-purple-500 border-t-transparent rounded-full mx-auto mb-3 sm:mb-4"></div>
-                  <p className="text-base sm:text-lg font-medium text-slate-900 dark:text-white">Loading review data...</p>
+                  <div className="animate-spin w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 border-4 border-teal-500 border-t-transparent rounded-full mx-auto mb-3 sm:mb-4"></div>
+                  <p className="text-base sm:text-lg font-light text-slate-900 dark:text-white">Loading review data...</p>
                   <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1 sm:mt-2">Preparing transactions and processing results</p>
                 </div>
               </div>
@@ -1442,12 +1442,12 @@ export default function Dashboard() {
             <div className="bg-white/95 dark:bg-black/95 backdrop-blur-sm rounded-2xl p-6 sm:p-8 lg:p-12 border border-slate-200/60 dark:border-gray-700/60 shadow-xl shadow-slate-500/10 dark:shadow-black/20">
               <div className="flex items-center justify-center">
                 <div className="text-center w-full max-w-md">
-                  <div className="animate-spin w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 border-4 border-purple-500 border-t-transparent rounded-full mx-auto mb-3 sm:mb-4"></div>
-                  <p className="text-base sm:text-lg font-medium text-slate-900 dark:text-white mb-2">{processingStep}</p>
+                  <div className="animate-spin w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 border-4 border-teal-500 border-t-transparent rounded-full mx-auto mb-3 sm:mb-4"></div>
+                  <p className="text-base sm:text-lg font-light text-slate-900 dark:text-white mb-2">{processingStep}</p>
                   {processingProgress > 0 && (
                     <div className="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2 mb-2">
                       <div 
-                        className="bg-gradient-to-r from-purple-500 to-purple-600 h-2 rounded-full transition-all duration-300 ease-out"
+                        className="bg-gradient-to-r from-teal-400 to-teal-500 h-2 rounded-full transition-all duration-300 ease-out"
                         style={{ width: `${processingProgress}%` }}
                       />
                     </div>
@@ -1470,21 +1470,8 @@ export default function Dashboard() {
             >
 
 
-              <div className="bg-white/95 dark:bg-black/95 backdrop-blur-sm rounded-2xl p-6 sm:p-8 lg:p-12 border border-slate-200/60 dark:border-gray-700/60 shadow-xl shadow-slate-500/10 dark:shadow-black/20">
-                {/* Enhanced Client Label */}
-                <div className="text-center mb-6">
-                  <div className="inline-flex items-center gap-2 px-4 py-2 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200/60 dark:border-slate-700/60">
-                    <Building2 className="w-4 h-4 text-slate-500 dark:text-slate-400" />
-                    <span className="text-sm text-slate-600 dark:text-slate-400">
-                      Working on: <span className="font-semibold text-slate-800 dark:text-slate-200">{clientName}</span>
-                    </span>
-                  </div>
-                  {clientName && clientName !== 'Select Client' && (
-                    <div className="mt-2 text-xs text-slate-500 dark:text-slate-400">
-                      {getMockClientById(clientId || '')?.industry || 'Professional Services'} • {getMockClientById(clientId || '')?.primaryContact?.name || 'Primary Contact'}
-                    </div>
-                  )}
-                </div>
+              <div className="bg-white/95 dark:bg-black/95 backdrop-blur-sm rounded-2xl p-6 sm:p-8 lg:p-12 border-2 border-teal-300 dark:border-teal-500 shadow-xl shadow-teal-500/10 dark:shadow-teal-500/20">
+                {/* B2C: Removed client label - now personal business focus */}
                 <div className="flex items-center justify-center mb-6 sm:mb-8 lg:mb-10">
                   <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold text-slate-900 dark:text-white" style={{ fontFamily: 'Poppins, -apple-system, BlinkMacSystemFont, sans-serif' }}>
                     Upload Bank Statement
@@ -1505,7 +1492,7 @@ export default function Dashboard() {
                         initial={{ opacity: 0, scale: 0.95, y: 20 }}
                         animate={{ opacity: 1, scale: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.1, ease: "easeOut" }}
-                        className="bg-gradient-to-r from-blue-50/80 to-purple-50/80 dark:from-blue-900/20 dark:to-purple-900/20 border border-blue-200/60 dark:border-blue-800/60 rounded-3xl p-8 backdrop-blur-sm shadow-xl"
+                        className="bg-gradient-to-r from-blue-50/80 to-teal-50/80 dark:from-blue-900/20 dark:to-teal-900/20 border border-blue-200/60 dark:border-blue-800/60 rounded-3xl p-8 backdrop-blur-sm shadow-xl"
                       >
                       <div className="flex items-center justify-between">
                           <div className="flex items-center space-x-4">
@@ -1513,7 +1500,7 @@ export default function Dashboard() {
                               initial={{ scale: 0, rotate: -180 }}
                               animate={{ scale: 1, rotate: 0 }}
                               transition={{ duration: 0.5, delay: 0.2, ease: "easeOut" }}
-                              className="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-2xl flex items-center justify-center shadow-lg"
+                              className="w-12 h-12 bg-gradient-to-br from-blue-500 to-teal-500 rounded-2xl flex items-center justify-center shadow-lg"
                             >
                               <span className="text-white text-xl">📁</span>
                             </motion.div>
@@ -1522,10 +1509,10 @@ export default function Dashboard() {
                               animate={{ opacity: 1, x: 0 }}
                               transition={{ duration: 0.5, delay: 0.3, ease: "easeOut" }}
                             >
-                              <h3 className="text-lg font-bold text-blue-900 dark:text-blue-200">
+                              <h3 className="text-lg font-light text-blue-900 dark:text-blue-200">
                                 Files Ready for Assignment
                             </h3>
-                              <p className="text-sm text-blue-700 dark:text-blue-300 mt-1">
+                              <p className="text-sm font-light text-blue-700 dark:text-blue-300 mt-1">
                               {fileGroups.length} file{fileGroups.length !== 1 ? 's' : ''} uploaded • {fileGroups.reduce((total, group) => total + group.transactions.length, 0)} total transactions
                             </p>
                             </motion.div>
@@ -1537,18 +1524,18 @@ export default function Dashboard() {
                             whileHover={{ scale: 1.05 }}
                             whileTap={{ scale: 0.95 }}
                           onClick={handleBatchAccountAssignment}
-                            className="px-8 py-4 text-white rounded-2xl transition-all duration-300 font-semibold shadow-lg hover:shadow-xl"
+                            className="px-8 py-4 text-green-800 dark:text-green-800 rounded-2xl transition-all duration-300 font-light shadow-lg hover:shadow-xl"
                             style={{ 
-                              background: 'linear-gradient(to right, #c084fc, #a855f7)', 
-                              backgroundImage: 'linear-gradient(to right, #c084fc, #a855f7)' 
+                              background: 'linear-gradient(to right, #5EEAD4, #2DD4BF)', 
+                              backgroundImage: 'linear-gradient(to right, #5EEAD4, #2DD4BF)' 
                             }}
                             onMouseEnter={(e) => {
-                              e.currentTarget.style.background = 'linear-gradient(to right, #a855f7, #9333ea)';
-                              e.currentTarget.style.backgroundImage = 'linear-gradient(to right, #a855f7, #9333ea)';
+                              e.currentTarget.style.background = 'linear-gradient(to right, #2DD4BF, #14B8A6)';
+                              e.currentTarget.style.backgroundImage = 'linear-gradient(to right, #2DD4BF, #14B8A6)';
                             }}
                             onMouseLeave={(e) => {
-                              e.currentTarget.style.background = 'linear-gradient(to right, #c084fc, #a855f7)';
-                              e.currentTarget.style.backgroundImage = 'linear-gradient(to right, #c084fc, #a855f7)';
+                              e.currentTarget.style.background = 'linear-gradient(to right, #5EEAD4, #2DD4BF)';
+                              e.currentTarget.style.backgroundImage = 'linear-gradient(to right, #5EEAD4, #2DD4BF)';
                             }}
                         >
                             Assign Accounts
@@ -1584,7 +1571,7 @@ export default function Dashboard() {
                                   transition={{ duration: 0.4, delay: 0.4 + (index * 0.1), ease: "easeOut" }}
                                   className="w-10 h-10 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl flex items-center justify-center shadow-lg"
                                 >
-                                <span className="text-white font-bold text-sm">{index + 1}</span>
+                                <span className="text-white font-light text-sm">{index + 1}</span>
                                 </motion.div>
                           <div>
                                   <h5 className="font-semibold text-gray-900 dark:text-white text-lg">
@@ -1715,7 +1702,10 @@ export default function Dashboard() {
               {/* Transaction Review */}
               <div className="bg-white dark:bg-black rounded-2xl p-12 border border-slate-200/60 dark:border-gray-700/60 shadow-xl shadow-slate-500/10 dark:shadow-black/20">
                 <div className="flex items-center justify-center mb-10">
-                  <h2 className="text-2xl md:text-3xl font-bold text-slate-900 dark:text-white" style={{ fontFamily: 'Poppins, -apple-system, BlinkMacSystemFont, sans-serif' }}>
+                  <h2 
+                    className="text-2xl md:text-3xl font-light text-slate-900 dark:text-white" 
+                    style={{ fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif' }}
+                  >
                     Review & Code Transactions
                   </h2>
                 </div>
@@ -1723,7 +1713,8 @@ export default function Dashboard() {
                   <div className="flex items-center space-x-3">
                     <button
                       onClick={handleNewFile}
-                      className="px-6 py-3 bg-red-50 dark:bg-red-900/20 text-red-700 dark:text-red-300 rounded-xl hover:bg-red-100 dark:hover:bg-red-900/30 transition-all duration-200 font-medium border border-red-200 dark:border-red-700"
+                      className="px-6 py-3 bg-red-50 dark:bg-red-900/20 text-red-700 dark:text-red-300 rounded-xl hover:bg-red-100 dark:hover:bg-red-900/30 transition-all duration-200 font-light border border-red-200 dark:border-red-700"
+                      style={{ fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif' }}
                     >
                       Start Over
                     </button>
@@ -1735,12 +1726,11 @@ export default function Dashboard() {
                         backgroundColor: '#E8D5FF'
                       }}
                       whileTap={{ scale: 0.98 }}
-                      className="px-6 py-3.5 rounded-full font-medium transition-all duration-200 flex items-center space-x-2 border-0"
+                      className="px-6 py-3.5 rounded-full font-light transition-all duration-200 flex items-center space-x-2 border-0"
                       style={{
                         backgroundColor: '#F5F0FF',
                         color: '#7A5AF8',
-                        fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
-                        fontWeight: '500'
+                        fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
                       }}
                     >
                       <span>Ready to export?</span>
@@ -1750,7 +1740,12 @@ export default function Dashboard() {
                 </div>
                 {/* Province Selector */}
                 <div className="mb-8 flex items-center justify-center space-x-4">
-                  <label className="text-sm font-semibold text-gray-700 dark:text-gray-300">Province:</label>
+                  <label 
+                    className="text-sm font-light text-gray-700 dark:text-gray-300"
+                    style={{ fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif' }}
+                  >
+                    Province:
+                  </label>
                   <ProvinceSelector
                     value={selectedProvince}
                     onChange={handleProvinceChange}
@@ -1786,7 +1781,10 @@ export default function Dashboard() {
                   <div className="w-12 h-12 bg-gradient-to-br from-amber-500 to-amber-600 rounded-xl flex items-center justify-center shadow-lg">
                     <span className="text-white font-bold text-lg">4</span>
                   </div>
-                  <h2 className="text-2xl md:text-3xl font-bold text-slate-900 dark:text-white" style={{ fontFamily: 'Poppins, -apple-system, BlinkMacSystemFont, sans-serif' }}>
+                  <h2 
+                    className="text-2xl md:text-3xl font-light text-slate-900 dark:text-white" 
+                    style={{ fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif' }}
+                  >
                     Export for Accounting
                   </h2>
                 </div>
@@ -1799,7 +1797,7 @@ export default function Dashboard() {
                   </button>
                   <button
                     onClick={() => setShowEmailDialog(true)}
-                    className="px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-xl hover:from-blue-600 hover:to-purple-600 transition-all duration-200 font-medium shadow-lg shadow-blue-500/25"
+                    className="px-6 py-3 bg-gradient-to-r from-teal-400 to-teal-500 text-green-800 dark:text-green-800 rounded-xl hover:from-teal-500 hover:to-teal-600 transition-all duration-200 font-light shadow-lg shadow-teal-500/25"
                   >
                     📧 Email GIFI Report
                   </button>

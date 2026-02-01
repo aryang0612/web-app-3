@@ -20,20 +20,9 @@ export default function PendingApprovalPage() {
   const router = useRouter();
 
   useEffect(() => {
-    console.log('🔍 Pending Page: useEffect triggered', { user: !!user, loading, userEmail: user?.email });
-    
-    if (!loading) {
-      if (!user) {
-        console.log('🔍 Pending Page: No user, redirecting to login');
-        router.push('/login');
-        return;
-      }
-
-      console.log('🔍 Pending Page: User found, checking status');
-      // Check if user is already approved
-      checkUserStatus();
-    }
-  }, [user, loading, router]);
+    // No auth needed - redirect to dashboard
+    router.push('/dashboard');
+  }, [router]);
 
   const checkUserStatus = async () => {
     try {

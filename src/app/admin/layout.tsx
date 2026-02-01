@@ -23,22 +23,8 @@ export default function AdminLayout({ children }: AdminLayoutProps) {
   const router = useRouter();
   const pathname = usePathname();
 
-  // Check if user is admin
-  React.useEffect(() => {
-    if (user && user.email !== 'aryan@ledgrly.ai') {
-      router.push('/dashboard');
-      return;
-    }
-    
-    if (!user) {
-      router.push('/login');
-      return;
-    }
-  }, [user, router]);
-
-  if (!user || user.email !== 'aryan@ledgrly.ai') {
-    return null;
-  }
+  // No auth needed - allow access
+  // Admin check removed - anyone can access admin pages now
 
   const navItems = [
     {

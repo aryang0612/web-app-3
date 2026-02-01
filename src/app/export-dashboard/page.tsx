@@ -23,7 +23,10 @@ import {
   ChevronDown,
   ChevronUp,
   Check,
-  Send
+  Send,
+  BarChart3,
+  FileCheck,
+  Save
 } from 'lucide-react';
 
 import NavigationBar from '../../components/NavigationBar';
@@ -180,11 +183,11 @@ export default function ExportDashboardPage() {
       logo: 'https://upload.wikimedia.org/wikipedia/en/archive/9/9f/20171204173437%21Xero_software_logo.svg'
     },
     { 
-      id: 'ufile', 
-      name: 'UFile', 
-      icon: Upload, 
-      color: 'ufile',
-      logo: 'https://pbs.twimg.com/profile_images/684125638819721216/7jnAUPJi_400x400.jpg'
+      id: 'quickbooks', 
+      name: 'QuickBooks', 
+      icon: FileSpreadsheet, 
+      color: 'quickbooks',
+      logo: '/logo.png'
     }
   ];
 
@@ -366,12 +369,12 @@ export default function ExportDashboardPage() {
           ref={buttonRef}
           type="button"
           onClick={handleButtonClick}
-          className="w-full px-3 py-2 text-sm text-left border rounded-xl flex items-center justify-between focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+          className="w-full px-3 py-2 text-xs font-light text-left border rounded-xl flex items-center justify-between focus:ring-2 focus:ring-blue-500 focus:border-transparent"
           style={{
             borderColor: '#E5E7EB',
             backgroundColor: '#FFFFFF',
             color: 'rgb(26, 26, 26)',
-            fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
+            fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
           }}
         >
           <span style={{ color: value ? 'rgb(26, 26, 26)' : '#64748B' }}>
@@ -411,7 +414,10 @@ export default function ExportDashboardPage() {
                       value={searchTerm}
                       onChange={(e) => setSearchTerm(e.target.value)}
                       placeholder="Search here"
-                      className="w-full pl-8 pr-3 py-2 text-sm border border-gray-200 dark:border-gray-600 rounded bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                      className="w-full pl-8 pr-3 py-2 text-xs font-light border border-gray-200 dark:border-gray-600 rounded bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                      style={{
+                        fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
+                      }}
                       autoFocus
                     />
                   </div>
@@ -422,13 +428,20 @@ export default function ExportDashboardPage() {
                       <button
                         key={option}
                         onClick={() => handleSelect(option)}
-                        className="w-full px-3 py-2 text-left text-sm text-gray-900 dark:text-white hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-colors border-none bg-transparent"
+                        className="w-full px-3 py-2 text-left text-xs font-light text-gray-900 dark:text-white hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-colors border-none bg-transparent"
+                        style={{
+                          fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
+                        }}
                       >
                         {option}
                       </button>
                     ))
                   ) : (
-                    <div className="px-3 py-2 text-sm text-gray-500 dark:text-gray-400">
+                    <div className="px-3 py-2 text-xs font-light text-gray-500 dark:text-gray-400"
+                      style={{
+                        fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
+                      }}
+                    >
                       No options found
                     </div>
                   )}
@@ -475,13 +488,13 @@ export default function ExportDashboardPage() {
               transition={{ duration: 0.6 }}
             >
               <h1 
-                className="text-4xl md:text-5xl font-medium mb-6 tracking-tight leading-tight py-2"
+                className="text-4xl md:text-5xl font-light mb-6 tracking-tight leading-tight py-2"
                 style={{
-                  background: 'linear-gradient(135deg, #667eea 0%, #764ba2 25%, #e879f9 50%, #ec4899 75%, #4facfe 100%)',
+                  background: 'linear-gradient(135deg, #0D9488 0%, #14B8A6 25%, #2DD4BF 50%, #5EEAD4 75%, #99F6E4 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                   backgroundClip: 'text',
-                  filter: 'drop-shadow(0 4px 12px rgba(147, 51, 234, 0.15))',
+                  filter: 'drop-shadow(0 4px 12px rgba(13, 148, 136, 0.25))',
                   minHeight: '1.2em'
                 }}
               >
@@ -491,9 +504,9 @@ export default function ExportDashboardPage() {
                 )}
               </h1>
               <p 
-                className="text-lg font-light max-w-2xl mx-auto"
+                className="text-sm font-light max-w-2xl mx-auto"
                 style={{
-                  fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+                  fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
                   color: '#6B7280'
                 }}
               >
@@ -552,26 +565,26 @@ export default function ExportDashboardPage() {
                       taxcycle: { 
                         bg: '#F8FAFC', 
                         icon: '#ee3b2e', 
-                        button: 'linear-gradient(135deg, #C084FC, #A855F7)',
-                        buttonHover: 'linear-gradient(135deg, #A855F7, #9333EA)'
+                        button: 'linear-gradient(135deg, #5EEAD4, #2DD4BF)',
+                        buttonHover: 'linear-gradient(135deg, #2DD4BF, #14B8A6)'
                       },
                       turbotax: { 
                         bg: '#F8FAFC', 
                         icon: '#d62f28', 
-                        button: 'linear-gradient(135deg, #C084FC, #A855F7)',
-                        buttonHover: 'linear-gradient(135deg, #A855F7, #9333EA)'
+                        button: 'linear-gradient(135deg, #5EEAD4, #2DD4BF)',
+                        buttonHover: 'linear-gradient(135deg, #2DD4BF, #14B8A6)'
                       },
                       xero: { 
                         bg: '#F8FAFC', 
                         icon: '#1ab4d7', 
-                        button: 'linear-gradient(135deg, #C084FC, #A855F7)',
-                        buttonHover: 'linear-gradient(135deg, #A855F7, #9333EA)'
+                        button: 'linear-gradient(135deg, #5EEAD4, #2DD4BF)',
+                        buttonHover: 'linear-gradient(135deg, #2DD4BF, #14B8A6)'
                       },
-                      ufile: { 
+                      quickbooks: { 
                         bg: '#F8FAFC', 
-                        icon: '#ed4135', 
-                        button: 'linear-gradient(135deg, #C084FC, #A855F7)',
-                        buttonHover: 'linear-gradient(135deg, #A855F7, #9333EA)'
+                        icon: '#0077C5', 
+                        button: 'linear-gradient(135deg, #5EEAD4, #2DD4BF)',
+                        buttonHover: 'linear-gradient(135deg, #2DD4BF, #14B8A6)'
                       }
                     };
                     
@@ -612,19 +625,19 @@ export default function ExportDashboardPage() {
                             
                             <div>
                               <h3 
-                                className="font-medium text-sm"
+                                className="font-light text-xs"
                                 style={{ 
                                   color: '#1A1A1A',
-                                  fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
+                                  fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
                                 }}
                               >
                                 {software.name}
                               </h3>
                               <p 
-                                className="text-xs mt-1"
+                                className="text-xs mt-1 font-light"
                                 style={{ 
                                   color: '#64748B',
-                                  fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
+                                  fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
                                 }}
                               >
                                 Export to {software.name}
@@ -640,10 +653,10 @@ export default function ExportDashboardPage() {
                                   className="h-2"
                                 />
                                 <div 
-                                  className="text-xs font-medium"
+                                  className="text-xs font-light"
                                   style={{ 
                                     color: '#64748B',
-                                    fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
+                                    fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
                                   }}
                                 >
                                   {Math.round(progress)}% Complete
@@ -653,10 +666,10 @@ export default function ExportDashboardPage() {
                               <motion.button 
                                 whileHover={{ scale: 1.02, boxShadow: '0 8px 32px rgba(0, 0, 0, 0.12)' }}
                                 whileTap={{ scale: 0.98 }}
-                                className="w-full py-3 px-4 text-white rounded-xl text-xs font-medium transition-all duration-200"
+                                className="w-full py-3 px-4 text-green-800 dark:text-green-800 rounded-xl text-xs font-light transition-all duration-200"
                                 style={{
                                   background: colors.button,
-                                  fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+                                  fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
                                   border: 'none',
                                   boxShadow: '0 4px 16px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04)'
                                 }}
@@ -678,7 +691,7 @@ export default function ExportDashboardPage() {
                   <div className="grid grid-cols-3 gap-4 text-center">
                     <div>
                       <div 
-                        className="text-lg font-bold"
+                        className="text-sm font-light"
                         style={{ 
                           color: '#10B981',
                           fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
@@ -687,10 +700,10 @@ export default function ExportDashboardPage() {
                         479
                       </div>
                       <div 
-                        className="text-xs"
+                        className="text-xs font-light"
                         style={{ 
                           color: '#64748B',
-                          fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
+                          fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
                         }}
                       >
                         Ready to Export
@@ -698,7 +711,7 @@ export default function ExportDashboardPage() {
                     </div>
                     <div>
                       <div 
-                        className="text-lg font-bold"
+                        className="text-sm font-light"
                         style={{ 
                           color: '#0EA5E9',
                           fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
@@ -707,10 +720,10 @@ export default function ExportDashboardPage() {
                         $12,847
                       </div>
                       <div 
-                        className="text-xs"
+                        className="text-xs font-light"
                         style={{ 
                           color: '#64748B',
-                          fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
+                          fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
                         }}
                       >
                         Total Value
@@ -725,10 +738,10 @@ export default function ExportDashboardPage() {
                         />
                       </div>
                       <div 
-                        className="text-xs"
+                        className="text-xs font-light"
                         style={{ 
                           color: '#64748B',
-                          fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
+                          fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
                         }}
                       >
                         Last Export
@@ -738,7 +751,7 @@ export default function ExportDashboardPage() {
                 </div>
               </motion.div>
 
-              {/* Right Section - Approved Transactions */}
+              {/* Right Section - Download Reports */}
               <motion.div
                 initial={{ opacity: 0, x: 20 }}
                 animate={{ opacity: 1, x: 0 }}
@@ -752,8 +765,8 @@ export default function ExportDashboardPage() {
               >
                 <div className="flex items-center justify-between mb-8">
                   <div className="flex items-center gap-3">
-                    <div className="p-3 rounded-xl" style={{ backgroundColor: '#F0FDF4' }}>
-                      <CheckCircle className="w-6 h-6" style={{ color: '#10B981' }} />
+                    <div className="p-3 rounded-xl" style={{ backgroundColor: '#EEF2FF' }}>
+                      <Download className="w-6 h-6" style={{ color: '#6366F1' }} />
                     </div>
                     <h2 
                       className="text-xl font-light"
@@ -762,7 +775,7 @@ export default function ExportDashboardPage() {
                         fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
                       }}
                     >
-                      Approved Transactions
+                      Download Reports
                     </h2>
                   </div>
                   <motion.button 
@@ -775,285 +788,107 @@ export default function ExportDashboardPage() {
                   </motion.button>
                 </div>
 
-                {/* Approved Transactions Table */}
-                <div 
-                  className="overflow-hidden rounded-xl backdrop-blur-sm border"
-                  style={{
-                    backgroundColor: '#FAFBFC',
-                    borderColor: '#E5E7EB'
-                  }}
-                >
-                  <div className="overflow-x-auto">
-                    <table className="w-full">
-                      <thead style={{ backgroundColor: '#F8FAFC', borderBottom: '1px solid #E5E7EB' }}>
-                        <tr>
-                          <th 
-                            className="px-4 py-3 text-left text-xs font-medium uppercase tracking-wider"
+                {/* Download Reports Grid */}
+                <div className="grid grid-cols-1 gap-4">
+                  {[
+                    { 
+                      id: 'pnl', 
+                      name: 'P&L Statement', 
+                      icon: BarChart3, 
+                      description: 'Profit & Loss report for the period',
+                      color: '#10B981'
+                    },
+                    { 
+                      id: 'balance', 
+                      name: 'Balance Sheet', 
+                      icon: FileCheck, 
+                      description: 'Assets, liabilities, and equity snapshot',
+                      color: '#6366F1'
+                    },
+                    { 
+                      id: 'summary', 
+                      name: 'Transaction Summary', 
+                      icon: FileSpreadsheet, 
+                      description: 'Complete transaction listing',
+                      color: '#0EA5E9'
+                    }
+                  ].map((report) => {
+                    const Icon = report.icon;
+                    return (
+                      <motion.div
+                        key={report.id}
+                        initial={{ opacity: 0, scale: 0.9 }}
+                        animate={{ opacity: 1, scale: 1 }}
+                        transition={{ duration: 0.3, delay: 0.1 }}
+                        whileHover={{ 
+                          scale: 1.02,
+                          transition: { duration: 0.2 }
+                        }}
+                        className="relative backdrop-blur-xl rounded-xl p-6 border shadow-lg hover:shadow-xl transition-all duration-300"
                             style={{ 
-                              color: '#64748B',
-                              fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                            }}
-                          >
-                            Date
-                          </th>
-                          <th 
-                            className="px-4 py-3 text-left text-xs font-medium uppercase tracking-wider"
-                            style={{ 
-                              color: '#64748B',
-                              fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                            }}
-                          >
-                            Description
-                          </th>
-                          <th 
-                            className="px-4 py-3 text-right text-xs font-medium uppercase tracking-wider"
-                            style={{ 
-                              color: '#64748B',
-                              fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                            }}
-                          >
-                            Amount
-                          </th>
-                          <th 
-                            className="px-4 py-3 text-left text-xs font-medium uppercase tracking-wider"
-                            style={{ 
-                              color: '#64748B',
-                              fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                            }}
-                          >
-                            Charter
-                          </th>
-                          <th 
-                            className="px-4 py-3 text-center text-xs font-medium uppercase tracking-wider"
-                            style={{ 
-                              color: '#64748B',
-                              fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                            }}
-                          >
-                            Actions
-                          </th>
-                        </tr>
-                      </thead>
-                      <tbody style={{ borderTop: '1px solid #E5E7EB' }}>
-                        <AnimatePresence mode="popLayout">
-                          {approvedTransactions.map((transaction) => (
-                            <motion.tr
-                              key={transaction.id}
-                              variants={animationVariants}
-                              initial="initial"
-                              animate="animate"
-                              exit="exit"
-                              layout
-                              className="hover:bg-slate-50/80 transition-colors"
+                          backgroundColor: '#FFFFFF',
+                          borderColor: '#F3F4F6',
+                          boxShadow: '0 2px 16px rgba(0, 0, 0, 0.04), 0 1px 4px rgba(0, 0, 0, 0.02)'
+                        }}
+                      >
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center gap-4">
+                            <div 
+                              className="p-3 rounded-xl"
+                              style={{ backgroundColor: `${report.color}15` }}
                             >
-                              <td className="px-4 py-3">
-                                <div 
-                                  className="text-sm"
-                                  style={{ 
-                                    color: '#64748B',
-                                    fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                                  }}
-                                >
-                                  {new Date(transaction.date).toLocaleDateString('en-CA')}
+                              <Icon className="w-6 h-6" style={{ color: report.color }} />
                                 </div>
-                              </td>
-                              <td className="px-4 py-3">
-                                <div className="flex items-center gap-3">
-                                  <div 
-                                    className="w-2 h-2 rounded-full flex-shrink-0"
-                                    style={{ backgroundColor: '#10B981' }}
-                                  ></div>
-                                  <span 
-                                    className="text-sm font-medium line-clamp-2"
-                                    style={{ 
-                                      color: 'rgb(26, 26, 26)',
-                                      fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                                    }}
-                                  >
-                                    {transaction.description}
-                                  </span>
-                                </div>
-                              </td>
-                              <td className="px-4 py-3 text-right">
-                                <div 
-                                  className="text-sm font-semibold"
-                                  style={{ 
-                                    color: 'rgb(26, 26, 26)',
-                                    fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                                  }}
-                                >
-                                  {formatCurrency(transaction.amount)}
-                                </div>
-                              </td>
-                              <td className="px-4 py-3">
-                                <span 
-                                  className="inline-flex items-center px-3 py-1.5 rounded-full text-xs font-medium"
-                                  style={{
-                                    backgroundColor: (() => {
-                                      const charter = transaction.charter.toLowerCase();
-                                      if (charter.includes('office') || charter.includes('expense')) return '#EEF2FF';
-                                      if (charter.includes('software') || charter.includes('technology')) return '#F0F9FF';
-                                      if (charter.includes('travel') || charter.includes('transportation')) return '#FEF3C7';
-                                      if (charter.includes('meal') || charter.includes('entertainment')) return '#F0FDF4';
-                                      if (charter.includes('marketing') || charter.includes('advertising')) return '#FAF5FF';
-                                      return '#F8FAFC';
-                                    })(),
-                                    color: (() => {
-                                      const charter = transaction.charter.toLowerCase();
-                                      if (charter.includes('office') || charter.includes('expense')) return '#3730A3';
-                                      if (charter.includes('software') || charter.includes('technology')) return '#0369A1';
-                                      if (charter.includes('travel') || charter.includes('transportation')) return '#92400E';
-                                      if (charter.includes('meal') || charter.includes('entertainment')) return '#047857';
-                                      if (charter.includes('marketing') || charter.includes('advertising')) return '#7C3AED';
-                                      return '#475569';
-                                    })(),
-                                    fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
-                                    border: '1px solid',
-                                    borderColor: (() => {
-                                      const charter = transaction.charter.toLowerCase();
-                                      if (charter.includes('office') || charter.includes('expense')) return '#C7D2FE';
-                                      if (charter.includes('software') || charter.includes('technology')) return '#BAE6FD';
-                                      if (charter.includes('travel') || charter.includes('transportation')) return '#FDE68A';
-                                      if (charter.includes('meal') || charter.includes('entertainment')) return '#BBF7D0';
-                                      if (charter.includes('marketing') || charter.includes('advertising')) return '#DDD6FE';
-                                      return '#E2E8F0';
-                                    })()
-                                  }}
-                                >
-                                  {transaction.charter}
-                                </span>
-                              </td>
-                              <td className="px-4 py-3 text-center">
-                                <motion.button
-                                  onClick={() => handleUnapprove(transaction)}
-                                  whileHover={{ scale: 1.05 }}
-                                  whileTap={{ scale: 0.95 }}
-                                  className="p-2 rounded-xl transition-all duration-200"
-                                  style={{
-                                    color: '#EF4444',
-                                    backgroundColor: '#FEF2F2'
-                                  }}
-                                  title="Unapprove Transaction"
-                                >
-                                  <X className="w-4 h-4" />
-                                </motion.button>
-                              </td>
-                            </motion.tr>
-                          ))}
-                        </AnimatePresence>
-                      </tbody>
-                    </table>
-                  </div>
-                  
-                  {/* Empty state */}
-                  {approvedTransactions.length === 0 && (
-                    <div className="text-center py-8">
-                      <CheckCircle className="w-12 h-12 mx-auto mb-4" style={{ color: '#9CA3AF' }} />
-                      <p 
-                        className="text-sm"
-                        style={{ 
-                          color: '#64748B',
-                          fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                        }}
-                      >
-                        No approved transactions
-                      </p>
-                    </div>
-                  )}
-                </div>
-
-                {/* Quick Stats */}
-                <div className="mt-6 pt-6 border-t" style={{ borderColor: '#E5E7EB' }}>
-                  <div className="grid grid-cols-3 gap-4 text-center">
                     <div>
-                      <div 
-                        className="text-lg font-bold"
+                              <h3 
+                                className="font-light text-sm"
                         style={{ 
-                          color: '#10B981',
+                                  color: '#1A1A1A',
                           fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
                         }}
                       >
-                        {approvedTransactions.length}
-                      </div>
-                      <div 
-                        className="text-xs"
+                                {report.name}
+                              </h3>
+                              <p 
+                                className="text-xs mt-1 font-light"
                         style={{ 
                           color: '#64748B',
-                          fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                        }}
-                      >
-                        Approved
-                      </div>
-                    </div>
-                    <div>
-                      <div 
-                        className="text-lg font-bold"
-                        style={{ 
-                          color: '#0EA5E9',
                           fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
                         }}
                       >
-                        <motion.span
-                          key={getTotalAmount(approvedTransactions)}
-                          initial={{ scale: 1.1 }}
-                          animate={{ scale: 1 }}
-                          transition={{ duration: 0.3 }}
-                        >
-                          {formatCurrency(getTotalAmount(approvedTransactions))}
-                        </motion.span>
+                                {report.description}
+                              </p>
                       </div>
-                      <div 
-                        className="text-xs"
-                        style={{ 
-                          color: '#64748B',
-                          fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                        }}
-                      >
-                        Total Value
                       </div>
-                    </div>
-                    <div>
-                      <div 
-                        className="text-lg font-bold"
-                        style={{ 
-                          color: '#EA580C',
-                          fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                        }}
-                      >
-                        {unapprovedTransactions.length}
-                      </div>
-                      <div 
-                        className="text-xs"
-                        style={{ 
-                          color: '#64748B',
-                          fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                        }}
-                      >
-                        Pending Review
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="mt-4">
                   <motion.button 
-                    whileHover={{ scale: 1.02 }}
+                            whileHover={{ scale: 1.02, boxShadow: '0 8px 32px rgba(0, 0, 0, 0.12)' }}
                     whileTap={{ scale: 0.98 }}
-                    className="w-full py-3 px-4 border rounded-xl transition-all duration-200 text-sm font-medium"
+                            className="px-6 py-3 text-green-800 dark:text-green-800 rounded-xl text-xs font-light transition-all duration-200 flex items-center gap-2"
                     style={{ 
-                      borderColor: '#E5E7EB',
-                      color: 'rgb(26, 26, 26)',
-                      backgroundColor: '#F8FAFC',
-                      fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                    }}
-                  >
-                    View All Approved Transactions
+                              background: 'linear-gradient(135deg, #5EEAD4, #2DD4BF)',
+                              fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+                              boxShadow: '0 4px 16px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04)'
+                            }}
+                  onClick={() => {
+                    if (report.id === 'pnl') {
+                      router.push('/export-dashboard/pnl');
+                    } else {
+                      showBanner('Report Download', `${report.name} download started`, 'success');
+                    }
+                  }}
+                          >
+                            <Download className="w-4 h-4" />
+                            Download
                   </motion.button>
+                        </div>
+                      </motion.div>
+                    );
+                  })}
                 </div>
               </motion.div>
             </div>
 
-            {/* Bottom Section - Client Query Table */}
+            {/* Bottom Section - Save & Download */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -1068,7 +903,7 @@ export default function ExportDashboardPage() {
               <div className="flex items-center justify-between mb-8">
                 <div className="flex items-center gap-3">
                   <div className="p-3 rounded-xl" style={{ backgroundColor: '#F0F9FF' }}>
-                    <Users className="w-6 h-6" style={{ color: '#0EA5E9' }} />
+                    <FileText className="w-6 h-6" style={{ color: '#0EA5E9' }} />
                   </div>
                   <h2 
                     className="text-xl font-light"
@@ -1077,395 +912,48 @@ export default function ExportDashboardPage() {
                       fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
                     }}
                   >
-                    Client Query Table
+                    Save & Download
                   </h2>
-                  {unapprovedTransactions.length > 0 && (
-                    <span 
-                      className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium"
-                      style={{
-                        backgroundColor: '#FEF3C7',
-                        color: '#92400E',
-                        fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                      }}
-                    >
-                      {unapprovedTransactions.length} Pending Review
-                    </span>
-                  )}
-                </div>
-                
-                <div className="flex items-center gap-3">
-                  <div className="relative">
-                    <Search className="w-4 h-4 absolute left-3 top-1/2 transform -translate-y-1/2" style={{ color: '#64748B' }} />
-                    <input
-                      type="text"
-                      placeholder="Search queries..."
-                      className="pl-10 pr-4 py-2 border rounded-xl bg-transparent text-sm"
-                      style={{ 
-                        borderColor: '#E5E7EB',
-                        color: 'rgb(26, 26, 26)',
-                        fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
-                        backgroundColor: '#FAFBFC'
-                      }}
-                    />
-                  </div>
-                  <motion.button 
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
-                    className="p-2 rounded-xl border transition-all duration-200"
-                    style={{ 
-                      borderColor: '#E5E7EB',
-                      backgroundColor: '#F8FAFC'
-                    }}
-                  >
-                    <Filter className="w-4 h-4" style={{ color: '#64748B' }} />
-                  </motion.button>
                 </div>
               </div>
 
-              {/* Client Query Table */}
-              <div 
-                className="overflow-hidden rounded-xl backdrop-blur-sm border"
-                style={{
-                  backgroundColor: '#FAFBFC',
-                  borderColor: '#E5E7EB'
-                }}
-              >
-                <div className="overflow-x-auto">
-                  <table className="w-full">
-                    <thead style={{ backgroundColor: '#F8FAFC', borderBottom: '1px solid #E5E7EB' }}>
-                      <tr>
-                        <th 
-                          className="px-4 py-3 text-left text-xs font-medium uppercase tracking-wider"
-                          style={{ 
-                            color: '#64748B',
-                            fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                          }}
-                        >
-                          Date
-                        </th>
-                        <th 
-                          className="px-4 py-3 text-left text-xs font-medium uppercase tracking-wider"
-                          style={{ 
-                            color: '#64748B',
-                            fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                          }}
-                        >
-                          Transaction
-                        </th>
-                        <th 
-                          className="px-4 py-3 text-right text-xs font-medium uppercase tracking-wider"
-                          style={{ 
-                            color: '#64748B',
-                            fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                          }}
-                        >
-                          Amount
-                        </th>
-                        <th 
-                          className="px-4 py-3 text-left text-xs font-medium uppercase tracking-wider"
-                          style={{ 
-                            color: '#64748B',
-                            fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                          }}
-                        >
-                          Charter
-                        </th>
-                        <th 
-                          className="px-4 py-3 text-left text-xs font-medium uppercase tracking-wider"
-                          style={{ 
-                            color: '#64748B',
-                            fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                          }}
-                        >
-                          Notes
-                        </th>
-                      </tr>
-                    </thead>
-                    <tbody style={{ borderTop: '1px solid #E5E7EB' }}>
-                      {/* Unapproved Transactions Rows */}
-                      <AnimatePresence>
-                        {unapprovedTransactions.map((transaction) => (
-                          <motion.tr
-                            key={`unapproved-${transaction.id}`}
-                            initial={{ opacity: 0, y: -20, backgroundColor: 'rgba(255, 165, 0, 0.1)' }}
-                            animate={{ opacity: 1, y: 0, backgroundColor: 'transparent' }}
-                            exit={{ 
-                              opacity: 0, 
-                              y: -20,
-                              transition: { duration: 0.3 }
-                            }}
-                            className="bg-orange-50/30 dark:bg-orange-900/10 hover:bg-orange-100/50 dark:hover:bg-orange-800/20 transition-colors"
-                          >
-                            <td className="px-4 py-3">
-                              <div 
-                                className="text-xs"
-                                style={{ 
-                                  color: '#64748B',
-                                  fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                                }}
-                              >
-                                {transaction.date}
-                              </div>
-                            </td>
-                            <td className="px-4 py-3">
-                              <div 
-                                className="text-sm font-medium"
-                                style={{ 
-                                  color: 'rgb(26, 26, 26)',
-                                  fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                                }}
-                              >
-                                {transaction.description.split(' - ')[0]}
-                              </div>
-                              <div 
-                                className="text-xs"
-                                style={{ 
-                                  color: '#64748B',
-                                  fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                                }}
-                              >
-                                {transaction.payee}
-                              </div>
-                            </td>
-                            <td className="px-4 py-3 text-right">
-                              <div 
-                                className="text-sm font-semibold"
-                                style={{ 
-                                  color: transaction.amount >= 0 ? '#10B981' : '#EF4444',
-                                  fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                                }}
-                              >
-                                {formatCurrency(transaction.amount)}
-                              </div>
-                            </td>
-                            <td className="px-4 py-3">
-                              <SearchableDropdown
-                                value={transaction.charter}
-                                onChange={(value) => handleUncategorizedUpdate(transaction.id, 'charter', value)}
-                                options={charterOptions}
-                                placeholder="Search here"
-                              />
-                            </td>
-                            <td className="px-4 py-3">
-                              <textarea
-                                value=""
-                                onChange={(e) => {/* Add handler if needed */}}
-                                placeholder="Add notes..."
-                                className="w-full px-3 py-2 text-sm border rounded-xl resize-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                                style={{
-                                  borderColor: '#E5E7EB',
-                                  backgroundColor: '#FFFFFF',
-                                  color: 'rgb(26, 26, 26)',
-                                  fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                                }}
-                                rows={2}
-                              />
-                            </td>
-                          </motion.tr>
-                        ))}
-                      </AnimatePresence>
-                      
-                      {/* Uncategorized Transactions Rows */}
-                      {uncategorizedTransactions.map((transaction, index) => (
-                        <tr 
-                          key={transaction.id}
-                          className="hover:bg-gray-50/50 dark:hover:bg-gray-700/50 transition-colors"
-                        >
-                          <td className="px-4 py-3">
-                            <div 
-                              className="text-xs"
-                              style={{ 
-                                color: '#64748B',
-                                fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                              }}
-                            >
-                              {transaction.date}
-                            </div>
-                          </td>
-                          <td className="px-4 py-3">
-                            <div 
-                              className="text-sm font-medium"
-                              style={{ 
-                                color: 'rgb(26, 26, 26)',
-                                fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                              }}
-                            >
-                              {transaction.description}
-                            </div>
-                            <div 
-                              className="text-xs"
-                              style={{ 
-                                color: '#64748B',
-                                fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                              }}
-                            >
-                              {transaction.payee}
-                            </div>
-                          </td>
-                          <td className="px-4 py-3 text-right">
-                            <div 
-                              className="text-sm font-semibold"
-                              style={{ 
-                                color: transaction.amount >= 0 ? '#10B981' : '#EF4444',
-                                fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                              }}
-                            >
-                              {formatCurrency(transaction.amount)}
-                            </div>
-                          </td>
-                          <td className="px-4 py-3">
-                            <SearchableDropdown
-                              value={transaction.charter}
-                              onChange={(value) => handleUncategorizedUpdate(transaction.id, 'charter', value)}
-                              options={charterOptions}
-                              placeholder="Search here"
-                            />
-                          </td>
-                          <td className="px-4 py-3">
-                            <textarea
-                              value={transaction.notes}
-                              onChange={(e) => handleUncategorizedUpdate(transaction.id, 'notes', e.target.value)}
-                              placeholder="Add notes..."
-                              className="w-full px-3 py-2 text-sm border rounded-xl resize-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                              style={{
-                                borderColor: '#E5E7EB',
-                                backgroundColor: '#FFFFFF',
-                                color: 'rgb(26, 26, 26)',
-                                fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                              }}
-                              rows={2}
-                            />
-                          </td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-                
-                {/* Empty state */}
-                {uncategorizedTransactions.length === 0 && unapprovedTransactions.length === 0 && (
-                  <div className="text-center py-8">
-                    <Users className="w-12 h-12 mx-auto mb-4" style={{ color: '#9CA3AF' }} />
-                    <p 
-                      className="text-sm"
-                      style={{ 
-                        color: '#64748B',
-                        fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                      }}
-                    >
-                      No uncategorized transactions to review
-                    </p>
-                  </div>
-                )}
-              </div>
-
-              {/* Send Query Button */}
-              <div className="mt-6 pt-6 border-t" style={{ borderColor: '#E5E7EB' }}>
-                <div className="flex items-center justify-between">
-                  <div 
-                    className="text-sm"
-                    style={{ 
-                      color: '#64748B',
-                      fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                    }}
-                  >
-                    91 transactions ready for query
-                  </div>
-                  
-                  {/* Demo Page Switcher */}
-                  <div className="flex items-center gap-2">
+              {/* Action Buttons */}
+              <div className="flex items-center gap-4">
                     <motion.button
-                      whileHover={{ scale: 1.05 }}
-                      whileTap={{ scale: 0.95 }}
-                      className="p-2 rounded-lg transition-all duration-200"
-                      style={{ 
-                        color: '#9CA3AF',
-                        backgroundColor: '#F8FAFC'
-                      }}
-                    >
-                      <ChevronUp className="w-4 h-4" />
+                  onClick={() => {
+                    showBanner('Saved', 'Transactions saved to ledger', 'success');
+                  }}
+                  whileHover={{ scale: 1.02, boxShadow: '0 8px 32px rgba(0, 0, 0, 0.12)' }}
+                  whileTap={{ scale: 0.98 }}
+                  className="flex-1 px-6 py-4 rounded-xl text-sm font-light transition-all duration-200 flex items-center justify-center gap-2"
+                        style={{
+                    background: 'linear-gradient(135deg, #5EEAD4, #2DD4BF)',
+                    color: '#166534',
+                    fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+                    boxShadow: '0 4px 16px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04)'
+                  }}
+                >
+                  <Save className="w-4 h-4" />
+                  Save to Ledger
                     </motion.button>
-                    
-                    <div className="flex items-center gap-1">
-                      <span 
-                        className="px-2 py-1 rounded-md text-xs font-medium"
-                        style={{
-                          backgroundColor: '#EEF2FF',
-                          color: '#3730A3',
-                          fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                        }}
-                      >
-                        1
-                      </span>
-                      <span 
-                        className="px-2 py-1 rounded-md text-xs font-medium"
-                        style={{
-                          color: '#64748B',
-                          fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                        }}
-                      >
-                        2
-                      </span>
-                      <span 
-                        className="px-2 py-1 rounded-md text-xs font-medium"
-                        style={{
-                          color: '#64748B',
-                          fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                        }}
-                      >
-                        3
-                      </span>
-                      <span 
-                        className="text-xs"
-                        style={{
-                          color: '#64748B',
-                          fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                        }}
-                      >
-                        ...
-                      </span>
-                      <span 
-                        className="px-2 py-1 rounded-md text-xs font-medium"
-                        style={{
-                          color: '#64748B',
-                          fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-                        }}
-                      >
-                        23
-                      </span>
-                    </div>
-                    
-                    <motion.button
-                      whileHover={{ scale: 1.05 }}
-                      whileTap={{ scale: 0.95 }}
-                      className="p-2 rounded-lg transition-all duration-200"
-                      style={{ 
-                        color: '#64748B',
-                        backgroundColor: '#F8FAFC'
-                      }}
-                    >
-                      <ChevronDown className="w-4 h-4" />
-                    </motion.button>
-                  </div>
                   
                   <motion.button
-                    onClick={handleSendQuery}
+                  onClick={() => {
+                    showBanner('Download Started', 'Report download initiated', 'success');
+                  }}
                     whileHover={{ scale: 1.02, boxShadow: '0 8px 32px rgba(0, 0, 0, 0.12)' }}
                     whileTap={{ scale: 0.98 }}
-                    className="px-6 py-3 rounded-xl font-medium transition-all duration-200"
+                  className="flex-1 px-6 py-4 rounded-xl text-sm font-light transition-all duration-200 flex items-center justify-center gap-2"
                     style={{
-                      background: 'linear-gradient(135deg, #7C3AED, #8B5CF6)',
-                      color: '#FFFFFF',
-                      fontFamily: '-apple-system, "SF Pro Text", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+                    background: 'linear-gradient(135deg, #5EEAD4, #2DD4BF)',
+                    color: '#166534',
+                    fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
                       boxShadow: '0 4px 16px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04)'
                     }}
                   >
-                    <div className="flex items-center gap-2">
-                      <FileText className="w-4 h-4" />
-                      Send Query to Client
-                    </div>
+                  <Download className="w-4 h-4" />
+                  Download Report
                   </motion.button>
-                </div>
               </div>
             </motion.div>
           </div>

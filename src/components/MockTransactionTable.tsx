@@ -63,8 +63,8 @@ interface MockTransactionTableProps {
 
 const mockPayees: MockPayee[] = [
   {
-    name: 'TechCorp Inc',
-    photo: '/assets/techcorp-logo.png',
+    name: 'WaterWorks Inc',
+    photo: '/assets/waterworks-logo.png',
     category: 'Income',
     aiSuggestion: 'Similar transaction detected: Direct deposit from employer'
   },

@@ -16,7 +16,7 @@ const mockClients: Client[] = [
   { id: 'client-4', name: 'Sparx Motors & Auto Parts' },
   { id: 'client-5', name: 'Westport Estates Development' },
   { id: 'client-6', name: 'Haircuts by Fred Salon' },
-  { id: 'client-7', name: 'TechCorp Solutions Inc.' },
+  { id: 'client-7', name: 'WaterWorks Inc.' },
   { id: 'client-8', name: 'Green Earth Consulting' },
   { id: 'client-9', name: 'Urban Design Studio' },
   { id: 'client-10', name: 'Coastal Retail Group' },

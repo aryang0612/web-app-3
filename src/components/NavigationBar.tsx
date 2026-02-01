@@ -188,7 +188,7 @@ export default function NavigationBar({
   // Get display name from profile or email - optimized to reduce logging
   const getDisplayName = (name?: string, email?: string) => {
     // Hard coded for this branch
-    return 'Tina MacIntosh';
+    return 'Luke';
   };
 
   // Get current user display info - memoized to prevent unnecessary recalculations
@@ -265,8 +265,8 @@ export default function NavigationBar({
                 <div className="relative">
                 <div className="w-12 h-12 flex items-center justify-center transition-all duration-500 group-hover:scale-105 relative" style={{ backgroundColor: 'transparent !important' }}>
                   {/* Enhanced Background Glow */}
-                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-indigo-500/20 via-purple-500/30 to-pink-500/20 opacity-60 group-hover:opacity-100 transition-all duration-500 blur-lg scale-110 group-hover:scale-125" />
-                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-blue-400/30 via-violet-400/40 to-purple-400/30 opacity-40 group-hover:opacity-80 transition-all duration-700 blur-md scale-105 group-hover:scale-120" />
+                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-teal-500/20 via-teal-500/30 to-teal-500/20 opacity-60 group-hover:opacity-100 transition-all duration-500 blur-lg scale-110 group-hover:scale-125" />
+                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-teal-400/30 via-teal-400/40 to-teal-400/30 opacity-40 group-hover:opacity-80 transition-all duration-700 blur-md scale-105 group-hover:scale-120" />
                   
                   {/* Logo with enhanced styling - FORCE TRANSPARENT */}
                   <div 
@@ -302,7 +302,7 @@ export default function NavigationBar({
             <div className="flex items-center gap-4">
                 {[
                 { key: 'dashboard', label: 'Dashboard', href: '/dashboard', icon: AppIcons.navigation.home },
-                { key: 'reconcile', label: 'Reconcile', href: '/', icon: AppIcons.files.file },
+                { key: 'reconcile', label: 'Review', href: '/', icon: AppIcons.files.file },
                 { key: 'reports', label: 'Reports', href: '/reports', icon: AppIcons.navigation.reports },
                 { key: 'settings', label: 'Settings', href: '/settings', icon: AppIcons.navigation.settings },
                 { key: 'help', label: 'Help', href: '/help', icon: AppIcons.navigation.help }
@@ -392,7 +392,7 @@ export default function NavigationBar({
                         {currentDisplayName}
                     </span>
                     <span className="text-xs text-slate-500 dark:text-slate-400 truncate max-w-[120px]">
-                      tina@rpfaccounting.com
+                      luke@waterworks.ca
                     </span>
                     </div>
                   <svg width="18" height="18" fill="none" viewBox="0 0 24 24" className={`ml-1 text-slate-400 transition-transform duration-200 ${isProfileOpen ? 'rotate-180' : ''}`}><path d="M6 9l6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>
@@ -435,7 +435,7 @@ export default function NavigationBar({
                               {currentDisplayName}
                             </p>
                         <p className="text-xs text-slate-500 dark:text-slate-400 truncate">
-                          tina@rpfaccounting.com
+                          luke@waterworks.ca
                             </p>
                           </div>
                         </div>

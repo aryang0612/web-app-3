@@ -19,7 +19,7 @@ export interface MockClient {
 export const mockClients: MockClient[] = [
   {
     id: 'client-001',
-    name: 'TechCorp Solutions Inc.',
+    name: 'WaterWorks Inc.',
     industry: 'Technology',
     description: 'Software development company specializing in enterprise solutions',
     primaryContact: {
@@ -218,5 +218,5 @@ export const getMockClientById = (id: string) => {
 };
 
 export const getDefaultClient = () => {
-  return mockClients[0]; // TechCorp Solutions Inc.
+  return mockClients[0]; // WaterWorks Inc.
 }; 

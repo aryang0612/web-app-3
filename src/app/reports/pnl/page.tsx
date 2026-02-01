@@ -8,6 +8,7 @@ import { ReportGenerator, FinancialData, ProfitLossData } from '../../../lib/rep
 import { ChartOfAccounts } from '../../../lib/chartOfAccounts';
 import { useFinancialData } from '../../../context/FinancialDataContext';
 import { useClient } from '../../../context/ClientContext';
+import { toast } from '../../../hooks/useToast';
 import { 
   Sparkles,
   CheckCircle,
@@ -452,9 +453,21 @@ export default function PnLPage() {
     setIsGenerating(true);
     try {
       const pdf = reportGenerator.generateProfitLossPDF(financialData);
-      pdf.save('profit-loss-report.pdf');
+      pdf.save('waterworks-profit-loss-report.pdf');
+      
+      // Show success notification
+      toast.success('PDF Export Complete', {
+        message: 'WaterWorks P&L report has been downloaded successfully',
+        duration: 4000
+      });
     } catch (error) {
       console.error('Failed to generate PDF:', error);
+      
+      // Show error notification
+      toast.error('PDF Export Failed', {
+        message: 'Unable to generate the P&L report. Please try again.',
+        duration: 5000
+      });
     } finally {
       setIsGenerating(false);
     }

@@ -82,6 +82,10 @@ export default function FileAccountAssignmentDialog({
   useEffect(() => {
     if (isOpen) {
       loadAccounts();
+    } else {
+      // Reset state when dialog closes
+      setSelectedAccountId('');
+      setSearchTerm('');
     }
   }, [isOpen]);
 
@@ -99,7 +103,10 @@ export default function FileAccountAssignmentDialog({
   }, [detectedBank, accounts]);
 
   const loadAccounts = async () => {
-    if (!user) return;
+    if (!user) {
+      setIsLoading(false);
+      return;
+    }
 
     try {
       setIsLoading(true);
@@ -151,49 +158,55 @@ export default function FileAccountAssignmentDialog({
         return;
       }
 
-      console.log('🔍 FileAccountAssignmentDialog: Found clients:', clients?.length);
-      clients?.forEach(client => {
-        console.log(`  - ${client.name} (${client.id})`);
-      });
-
-      // Get all accounts for all clients
-      const allAccounts: Account[] = [];
-      
-      for (const client of clients || []) {
-        const { data: clientAccounts, error: accountsError } = await supabase
-          .from('client_accounts')
-          .select('*')
-          .eq('client_id', client.id)
-          .eq('is_active', true)
-          .order('name');
-
-        if (accountsError) {
-          console.error(`Error loading accounts for client ${client.id}:`, accountsError);
-          continue;
+      // Use the same 4 accounts as the dashboard
+      const defaultAccounts: Account[] = [
+        {
+          id: 'acc-rbc-001',
+          name: 'Business Chequing',
+          type: 'checking',
+          bankName: 'RBC',
+          accountNumber: '1234',
+          description: 'Business chequing account',
+          isActive: true,
+          createdAt: new Date().toISOString(),
+          updatedAt: new Date().toISOString()
+        },
+        {
+          id: 'acc-td-001',
+          name: 'Business Savings',
+          type: 'savings',
+          bankName: 'TD Canada Trust',
+          accountNumber: '5678',
+          description: 'Business savings account',
+          isActive: true,
+          createdAt: new Date().toISOString(),
+          updatedAt: new Date().toISOString()
+        },
+        {
+          id: 'acc-cc-001',
+          name: 'Business Credit Card',
+          type: 'credit_card',
+          bankName: 'RBC',
+          accountNumber: '9012',
+          description: 'RBC business credit card',
+          isActive: true,
+          createdAt: new Date().toISOString(),
+          updatedAt: new Date().toISOString()
+        },
+        {
+          id: 'acc-cc-002',
+          name: 'Business Credit Card',
+          type: 'credit_card',
+          bankName: 'TD Canada Trust',
+          accountNumber: '3456',
+          description: 'TD business credit card',
+          isActive: true,
+          createdAt: new Date().toISOString(),
+          updatedAt: new Date().toISOString()
         }
+      ];
 
-        // Transform database accounts to match Account interface
-        const transformedAccounts: Account[] = (clientAccounts || []).map(dbAccount => ({
-          id: dbAccount.id,
-          name: dbAccount.name,
-          type: dbAccount.type,
-          bankName: dbAccount.bank_name,
-          accountNumber: dbAccount.account_number,
-          description: dbAccount.description || `${dbAccount.type} account`,
-          isActive: dbAccount.is_active,
-          createdAt: dbAccount.created_at,
-          updatedAt: dbAccount.updated_at
-        }));
-
-        allAccounts.push(...transformedAccounts);
-      }
-
-      console.log('🔍 FileAccountAssignmentDialog: Total accounts found:', allAccounts.length);
-      allAccounts.forEach(account => {
-        console.log(`  - ${account.name} (${account.type})`);
-      });
-
-      setAccounts(allAccounts);
+      setAccounts(defaultAccounts);
       
     } catch (error) {
       console.error('Error loading accounts:', error);
@@ -331,7 +344,7 @@ export default function FileAccountAssignmentDialog({
     switch (type) {
       case 'checking': return 'bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300';
       case 'savings': return 'bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-300';
-      case 'credit_card': return 'bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-300';
+      case 'credit_card': return 'bg-teal-100 text-green-800 dark:bg-teal-900/30 dark:text-green-300';
       case 'investment': return 'bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-300';
       default: return 'bg-gray-100 text-gray-700 dark:bg-black/30 dark:text-gray-300';
     }
@@ -361,14 +374,14 @@ export default function FileAccountAssignmentDialog({
           {/* Header */}
           <div className="flex items-center justify-between p-6 border-b border-gray-200 dark:border-gray-700">
             <div className="flex items-center gap-3">
-              <div className="p-2 bg-purple-100 dark:bg-purple-900/30 rounded-lg">
-                <Banknote className="w-6 h-6 text-purple-600 dark:text-purple-400" />
+              <div className="p-2 bg-teal-100 dark:bg-teal-900/30 rounded-lg">
+                <Banknote className="w-6 h-6 text-teal-600 dark:text-teal-400" />
               </div>
               <div>
-                <Dialog.Title className="text-xl font-semibold text-gray-900 dark:text-white">
+                <Dialog.Title className="text-xl font-light text-gray-900 dark:text-white">
                   Assign Account to File
                   {fileNumber && totalFiles && totalFiles > 1 && (
-                    <span className="ml-2 text-sm font-normal text-purple-600 dark:text-purple-400">
+                    <span className="ml-2 text-sm font-light text-teal-600 dark:text-teal-400">
                       ({fileNumber} of {totalFiles})
                     </span>
                   )}
@@ -387,7 +400,7 @@ export default function FileAccountAssignmentDialog({
           </div>
 
           {/* File Info */}
-          <div className="p-6 border-b border-gray-200 dark:border-gray-700 bg-gradient-to-r from-blue-50 to-purple-50 dark:from-blue-900/20 dark:to-purple-900/20">
+          <div className="p-6 border-b border-gray-200 dark:border-gray-700 bg-gradient-to-r from-blue-50 to-teal-50 dark:from-blue-900/20 dark:to-teal-900/20">
             <div className="flex items-center gap-4 mb-4">
               <div className="p-3 bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700">
                 <FileText className="w-6 h-6 text-blue-600 dark:text-blue-400" />
@@ -438,7 +451,7 @@ export default function FileAccountAssignmentDialog({
                   placeholder="Search accounts..."
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
-                  className="w-full pl-10 pr-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                  className="w-full pl-10 pr-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-teal-500 focus:border-transparent"
                 />
               </div>
 
@@ -461,7 +474,7 @@ export default function FileAccountAssignmentDialog({
                       onClick={() => setSelectedAccountId(account.id)}
                       className={`w-full p-4 text-left border-b border-gray-100 dark:border-gray-700 last:border-b-0 hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-200 ${
                         selectedAccountId === account.id 
-                          ? 'bg-gradient-to-r from-purple-50 to-blue-50 dark:from-purple-900/20 dark:to-blue-900/20 border-l-4 border-l-purple-500 shadow-sm' 
+                          ? 'bg-gradient-to-r from-teal-50 to-blue-50 dark:from-teal-900/20 dark:to-blue-900/20 border-l-4 border-l-teal-500 shadow-sm' 
                           : 'hover:border-l-4 hover:border-l-gray-300 dark:hover:border-l-gray-600'
                       }`}
                     >
@@ -479,8 +492,8 @@ export default function FileAccountAssignmentDialog({
                         </div>
                         {selectedAccountId === account.id && (
                           <div className="flex items-center gap-2">
-                            <div className="w-2 h-2 bg-purple-500 rounded-full animate-pulse"></div>
-                            <Check className="w-5 h-5 text-purple-600 dark:text-purple-400" />
+                            <div className="w-2 h-2 bg-teal-500 rounded-full animate-pulse"></div>
+                            <Check className="w-5 h-5 text-teal-600 dark:text-teal-400" />
                           </div>
                         )}
                       </div>
@@ -494,7 +507,7 @@ export default function FileAccountAssignmentDialog({
             <div className="mb-6">
               <button
                 onClick={() => setShowCreateAccount(!showCreateAccount)}
-                className="flex items-center gap-2 text-purple-600 dark:text-purple-400 hover:text-purple-700 dark:hover:text-purple-300 transition-colors"
+                className="flex items-center gap-2 text-teal-600 dark:text-teal-400 hover:text-teal-700 dark:hover:text-teal-300 transition-colors"
               >
                 <Plus className="w-4 h-4" />
                 <span>Create new account</span>
@@ -512,7 +525,7 @@ export default function FileAccountAssignmentDialog({
                         value={newAccountName}
                         onChange={(e) => setNewAccountName(e.target.value)}
                         placeholder="e.g., RBC Card 1024"
-                        className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                        className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-teal-500 focus:border-transparent"
                       />
                     </div>
                     
@@ -542,7 +555,7 @@ export default function FileAccountAssignmentDialog({
                         value={newBankName}
                         onChange={(e) => setNewBankName(e.target.value)}
                         placeholder="e.g., RBC, TD Bank"
-                        className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                        className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-teal-500 focus:border-transparent"
                       />
                     </div>
                     
@@ -555,7 +568,7 @@ export default function FileAccountAssignmentDialog({
                         value={newAccountNumber}
                         onChange={(e) => setNewAccountNumber(e.target.value)}
                         placeholder="e.g., 1024, 9988"
-                        className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-purple-500 focus:border-transparent"
+                        className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-teal-500 focus:border-transparent"
                       />
                     </div>
                   </div>
@@ -564,7 +577,7 @@ export default function FileAccountAssignmentDialog({
                     <button
                       onClick={handleCreateAccount}
                       disabled={!newAccountName.trim() || isLoading}
-                      className="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+                      className="px-4 py-2 bg-teal-600 text-green-800 rounded-lg hover:bg-teal-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors font-light"
                     >
                       {isLoading ? 'Creating...' : 'Create Account'}
                     </button>
@@ -581,7 +594,7 @@ export default function FileAccountAssignmentDialog({
           </div>
 
           {/* Footer */}
-          <div className="flex items-center justify-between p-6 border-t border-gray-200 dark:border-gray-700 bg-gradient-to-r from-gray-50 to-purple-50 dark:from-gray-800/50 dark:to-purple-900/20">
+          <div className="flex items-center justify-between p-6 border-t border-gray-200 dark:border-gray-700 bg-gradient-to-r from-gray-50 to-teal-50 dark:from-gray-800/50 dark:to-teal-900/20">
             <div className="text-sm text-gray-500 dark:text-gray-400">
               {selectedAccountId ? (
                 <div className="flex items-center gap-2 text-green-600 dark:text-green-400">
@@ -606,7 +619,7 @@ export default function FileAccountAssignmentDialog({
               <button
                 onClick={handleAssignAccount}
                 disabled={!selectedAccountId || isLoading}
-                className="px-6 py-2 bg-gradient-to-r from-purple-600 to-blue-600 text-white rounded-lg hover:from-purple-700 hover:to-blue-700 disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-200 flex items-center gap-2 shadow-lg shadow-purple-500/25"
+                className="px-6 py-2 bg-gradient-to-r from-teal-500 to-teal-600 text-green-800 dark:text-green-800 rounded-lg hover:from-teal-600 hover:to-teal-700 disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-200 flex items-center gap-2 shadow-lg shadow-teal-500/25 font-light"
               >
                 <ArrowRight className="w-4 h-4" />
                 Assign {transactionCount} Transaction{transactionCount !== 1 ? 's' : ''} to Account

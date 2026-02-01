@@ -627,12 +627,68 @@ export default function AccountMappingDialog({
 
     try {
       setIsLoading(true);
-      const engine = createTransferMatchingEngine(user.id);
-      await engine.initialize();
       
-      // Get accounts through the engine (this will load from database)
-      const accounts = engine.getInternalAccounts();
-      setInternalAccounts(accounts);
+      // Use the same 4 accounts as the dashboard
+      const defaultAccounts: InternalAccount[] = [
+        {
+          id: 'acc-rbc-001',
+          userId: user.id,
+          accountName: 'Business Chequing',
+          accountType: 'checking',
+          bankName: 'RBC',
+          accountNumberLast4: '1234',
+          chartAccountCode: '101',
+          isActive: true,
+          createdAt: new Date().toISOString(),
+          updatedAt: new Date().toISOString(),
+          displayName: 'Business Chequing - RBC (****1234)',
+          name: 'Business Chequing'
+        },
+        {
+          id: 'acc-td-001',
+          userId: user.id,
+          accountName: 'Business Savings',
+          accountType: 'savings',
+          bankName: 'TD Canada Trust',
+          accountNumberLast4: '5678',
+          chartAccountCode: '102',
+          isActive: true,
+          createdAt: new Date().toISOString(),
+          updatedAt: new Date().toISOString(),
+          displayName: 'Business Savings - TD Canada Trust (****5678)',
+          name: 'Business Savings'
+        },
+        {
+          id: 'acc-cc-001',
+          userId: user.id,
+          accountName: 'Business Credit Card',
+          accountType: 'credit_card',
+          bankName: 'RBC',
+          accountNumberLast4: '9012',
+          chartAccountCode: '201',
+          isActive: true,
+          createdAt: new Date().toISOString(),
+          updatedAt: new Date().toISOString(),
+          displayName: 'Business Credit Card - RBC (****9012)',
+          name: 'Business Credit Card'
+        },
+        {
+          id: 'acc-cc-002',
+          userId: user.id,
+          accountName: 'Business Credit Card',
+          accountType: 'credit_card',
+          bankName: 'TD Canada Trust',
+          accountNumberLast4: '3456',
+          chartAccountCode: '201',
+          isActive: true,
+          createdAt: new Date().toISOString(),
+          updatedAt: new Date().toISOString(),
+          displayName: 'Business Credit Card - TD Canada Trust (****3456)',
+          name: 'Business Credit Card'
+        }
+      ];
+      
+      setInternalAccounts(defaultAccounts);
     } catch (error) {
       console.error('Error loading internal accounts:', error);
       setError('Failed to load accounts. Please try again.');

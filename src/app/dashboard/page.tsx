@@ -6,9 +6,11 @@ import { useAuth } from '../../context/AuthContext';
 import { useProfile } from '../../lib/hooks/useProfile';
 import NavigationBar from '../../components/NavigationBar';
 import SmartSearchBar from '../../components/SmartSearchBar';
+import SearchResults from '../../components/SearchResults';
 import DashboardStats from '../../components/DashboardStats';
 import DashboardHeader from '../../components/DashboardHeader';
 import ClientOverview from '../../components/ClientOverview';
+import AccountsOverview from '../../components/AccountsOverview';
 import TasksAndActions from '../../components/TasksAndActions';
 import ClientCreationModal from '../../components/ClientCreationModal';
 import AnimatedFileUploader from '../../components/AnimatedFileUploader';
@@ -48,7 +50,10 @@ import {
   Building2,
   Receipt,
   ClipboardList,
-  FolderPlus
+  FolderPlus,
+  Sparkles,
+  FileCheck,
+  AlertTriangle
 } from 'lucide-react';
 
 interface Client {
@@ -83,7 +88,7 @@ interface Client {
   }>;
 }
 
-type TabType = 'Dashboard' | 'Clients' | 'Transactions' | 'Tasks' | 'Uploads';
+type TabType = 'Dashboard' | 'Accounts' | 'Transactions' | 'Tasks' | 'Uploads';
 
 export default function DashboardPage() {
   const router = useRouter();
@@ -115,7 +120,7 @@ export default function DashboardPage() {
     if (tabParam) {
       const normalizedTab = tabParam.charAt(0).toUpperCase() + tabParam.slice(1).toLowerCase();
       console.log('🔍 Dashboard: Normalized tab:', normalizedTab);
-      if (['Dashboard', 'Clients', 'Transactions', 'Tasks', 'Uploads'].includes(normalizedTab)) {
+      if (['Dashboard', 'Accounts', 'Transactions', 'Tasks', 'Uploads'].includes(normalizedTab)) {
         console.log('🔍 Dashboard: Setting active tab to:', normalizedTab);
         setActiveTab(normalizedTab as TabType);
       }
@@ -151,7 +156,7 @@ export default function DashboardPage() {
                 address: '789 Bay Street, Toronto, ON M5G 2N7',
                 business_type: 'Partnership',
                 province: 'Ontario',
-                notes: 'Full-service accounting firm specializing in small business',
+                notes: 'Small business specializing in professional services',
                 totalFiles: 32,
                 totalTransactions: 2156,
                 reconciledTransactions: 2089,
@@ -351,122 +356,37 @@ export default function DashboardPage() {
   };
 
   const getRecentActivity = (clientData: Client[] = clients) => {
-    // Generate realistic recent activities using new client names
+    // SMB milestones - no firm-facing names
     const activities = [
       {
         id: 'act-1',
-        type: 'reconciliation_completed',
-        client: 'Brosler Consulting',
-        description: 'Monthly reconciliation completed',
-        amount: 347,
+        type: 'ai_categorization',
+        description: 'AI auto-categorized 156 transactions from Shopify',
+        status: 'success',
         timestamp: '2024-03-15T09:15:00Z',
-        icon: CheckCircle
+        icon: Sparkles
       },
       {
         id: 'act-2',
-        type: 'files_uploaded',
-        client: 'Westport Estates',
-        description: 'Bank statements uploaded',
-        amount: 3,
+        type: 'report_generated',
+        description: 'Profit & Loss report for January is ready to view',
+        status: 'ready',
         timestamp: '2024-03-14T15:20:00Z',
-        icon: Upload
+        icon: FileCheck
       },
       {
         id: 'act-3',
-        type: 'ai_categorization',
-        client: 'Sparx Motors',
-        description: 'AI categorization completed',
-        amount: 156,
+        type: 'duplicate_detected',
+        description: 'Detected a potential duplicate payment to Adobe Systems',
+        status: 'warning',
         timestamp: '2024-03-12T13:20:00Z',
-        icon: Zap
-      },
-      {
-        id: 'act-4',
-        type: 'report_generated',
-        client: 'Aldenaire',
-        description: 'P&L report generated',
-        amount: 1,
-        timestamp: '2024-03-11T16:45:00Z',
-        icon: BarChart3
-      },
-      {
-        id: 'act-5',
-        type: 'transactions_processed',
-        client: 'Sangeetic',
-        description: 'Streaming revenue processed',
-        amount: 89,
-        timestamp: '2024-03-10T16:45:00Z',
-        icon: Receipt
-      },
-      {
-        id: 'act-6',
-        type: 'keyword_mapping',
-        client: 'Haircuts by Fred',
-        description: 'Custom keywords updated',
-        amount: 12,
-        timestamp: '2024-03-09T11:30:00Z',
-        icon: Target
-      },
-      {
-        id: 'act-7',
-        type: 'files_uploaded',
-        client: 'Brosler Consulting',
-        description: 'Client tax documents uploaded',
-        amount: 8,
-        timestamp: '2024-03-08T14:00:00Z',
-        icon: Upload
-      },
-      {
-        id: 'act-8',
-        type: 'reconciliation_completed',
-        client: 'Sparx Motors',
-        description: 'Service revenue reconciled',
-        amount: 234,
-        timestamp: '2024-03-07T10:15:00Z',
-        icon: CheckCircle
-      },
-      {
-        id: 'act-9',
-        type: 'expense_categorized',
-        client: 'Westport Estates',
-        description: 'Property expenses categorized',
-        amount: 78,
-        timestamp: '2024-03-06T14:30:00Z',
-        icon: Award
-      },
-      {
-        id: 'act-10',
-        type: 'client_created',
-        client: 'Sangeetic',
-        description: 'New client onboarded',
-        amount: 1,
-        timestamp: '2024-03-05T09:25:00Z',
-        icon: Users
-      },
-      {
-        id: 'act-11',
-        type: 'backup_completed',
-        client: 'Aldenaire',
-        description: 'Data backup completed',
-        amount: 1,
-        timestamp: '2024-03-04T08:00:00Z',
-        icon: Activity
-      },
-      {
-        id: 'act-12',
-        type: 'invoice_processed',
-        client: 'Haircuts by Fred',
-        description: 'Service invoices processed',
-        amount: 15,
-        timestamp: '2024-03-03T15:45:00Z',
-        icon: FileText
+        icon: AlertTriangle
       }
     ];
     
-    // Sort by timestamp and return the most recent
+    // Return activities sorted by timestamp (most recent first)
     return activities
-      .sort((a, b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime())
-      .slice(0, 10);
+      .sort((a, b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime());
   };
 
   const formatCurrency = (amount: number) => {
@@ -587,8 +507,8 @@ export default function DashboardPage() {
   };
 
   const getUserName = () => {
-    // Hard coded for this branch
-    return 'Tina MacIntosh';
+    // Generic name for B2C demo
+    return 'Luke';
   };
 
   if (isLoading) {
@@ -641,21 +561,21 @@ export default function DashboardPage() {
       >
         
         {/* TOP SECTION - Welcome & Search */}
-        <div className="pt-32 pb-16 px-6">
-          <div className="max-w-4xl mx-auto">
+        <div className="pt-24 pb-12 px-6">
+          <div className="max-w-5xl mx-auto">
             {/* Dynamic Welcome Header */}
             <DashboardHeader 
               userName={getUserName()}
               unreviewedCount={systemStats.totalTransactions ? 
                 systemStats.totalTransactions - systemStats.totalReconciled : 0
               }
-              className="mb-12"
+              className="mb-8"
             />
 
-            {/* Global Search Bar */}
-            <div className="flex justify-center w-full">
+            {/* Agentic Search Bar - Below subtitle */}
+            <div className="flex justify-center w-full mb-8">
               <SmartSearchBar 
-                placeholder="Search transactions, vendors, categories... ⌘K"
+                placeholder="Ask me anything about your finances... ⌘K"
                 onSearch={(query) => setSearchQuery(query)}
                 className="w-full max-w-4xl"
                 onShowShopifyModal={() => setShowShopifyModal(true)}
@@ -675,7 +595,7 @@ export default function DashboardPage() {
           >
             {[
               { id: 'Dashboard', icon: Home, label: 'Dashboard' },
-              { id: 'Clients', icon: FolderOpen, label: 'Clients' },
+              { id: 'Accounts', icon: FolderOpen, label: 'Accounts' },
               { id: 'Transactions', icon: ClipboardList, label: 'Transactions' },
               { id: 'Tasks', icon: CheckSquare, label: 'Tasks' },
               { id: 'Uploads', icon: Upload, label: 'Uploads' }
@@ -683,13 +603,13 @@ export default function DashboardPage() {
               <button
                 key={id}
                 onClick={() => setActiveTab(id as TabType)}
-                className={`relative flex items-center gap-2 px-4 py-2.5 rounded-xl font-medium text-sm transition-all duration-200 ${
+                className={`relative flex items-center gap-2 px-4 py-2.5 rounded-xl font-light text-sm transition-all duration-200 ${
                   activeTab === id
-                    ? 'bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white shadow-lg scale-105 shadow-purple-500/30'
+                    ? 'bg-gradient-to-r from-teal-400 via-teal-500 to-teal-600 text-green-800 shadow-lg scale-105 shadow-teal-500/30'
                     : 'hover:scale-105 hover:shadow-md'
                 }`}
                 style={activeTab !== id ? {
-                  background: 'linear-gradient(45deg, rgba(99, 102, 241, 0.1), rgba(139, 92, 246, 0.1), rgba(236, 72, 153, 0.1))',
+                  background: 'linear-gradient(45deg, rgba(20, 184, 166, 0.1), rgba(45, 212, 191, 0.1), rgba(94, 234, 212, 0.1))',
                   color: 'var(--theme-text-primary)',
                   transition: 'all 0.2s ease'
                 } : {}}
@@ -720,47 +640,143 @@ export default function DashboardPage() {
             }}
           >
                 <div className="flex items-center justify-between mb-6">
-                  <h3 className="text-xl font-semibold text-gray-900 dark:text-white">
+                  <h3 
+                    className="text-xl font-light text-gray-900 dark:text-white"
+                    style={{ fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif' }}
+                  >
                     Recent Activity
                   </h3>
-                  <button className="text-sm text-blue-500 hover:text-blue-600 transition-colors">
+                  <button 
+                    className="text-sm text-blue-500 hover:text-blue-600 transition-colors font-light"
+                    style={{ fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif' }}
+                  >
                     View all
                   </button>
                 </div>
                 <div className="space-y-4">
-                  {recentActivity.slice(0, 5).map((activity, index) => (
-                    <div
-                      key={activity.id}
-                      className="flex items-center gap-4 p-4 rounded-xl bg-gray-50/50 dark:bg-gray-800/50 hover:bg-gray-100/50 dark:hover:bg-gray-700/50 transition-colors"
-                    >
-                      <div className="w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center">
-                        <activity.icon className="w-5 h-5 text-blue-500" />
-              </div>
-              <div className="flex-1">
-                        <div className="font-medium text-gray-900 dark:text-white">
-                          {activity.client} – {activity.description}
-            </div>
-                        <div className="text-sm text-gray-500 dark:text-gray-400">
-                          {activity.amount} items • {new Date(activity.timestamp).toLocaleDateString()}
-            </div>
-          </div>
-                      <ArrowRight className="w-4 h-4 text-gray-400" />
-                  </div>
-                  ))}
+                  {recentActivity.map((activity, index) => {
+                    const getStatusColor = (status: string) => {
+                      switch (status) {
+                        case 'success':
+                          return 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400';
+                        case 'ready':
+                          return 'bg-blue-500/10 text-blue-600 dark:text-blue-400';
+                        case 'warning':
+                          return 'bg-amber-500/10 text-amber-600 dark:text-amber-400';
+                        default:
+                          return 'bg-gray-500/10 text-gray-600 dark:text-gray-400';
+                      }
+                    };
+
+                    const getStatusLabel = (status: string) => {
+                      switch (status) {
+                        case 'success':
+                          return 'Success';
+                        case 'ready':
+                          return 'Ready';
+                        case 'warning':
+                          return 'Warning';
+                        default:
+                          return 'Info';
+                      }
+                    };
+
+                    const getIconColor = (status: string) => {
+                      switch (status) {
+                        case 'success':
+                          return 'text-emerald-500';
+                        case 'ready':
+                          return 'text-blue-500';
+                        case 'warning':
+                          return 'text-amber-500';
+                        default:
+                          return 'text-gray-500';
+                      }
+                    };
+
+                    return (
+                      <div
+                        key={activity.id}
+                        className="flex items-center gap-4 p-4 rounded-xl bg-gray-50/50 dark:bg-gray-800/50 hover:bg-gray-100/50 dark:hover:bg-gray-700/50 transition-colors"
+                      >
+                        <div className={`w-10 h-10 ${getStatusColor(activity.status)} rounded-lg flex items-center justify-center`}>
+                          <activity.icon className={`w-5 h-5 ${getIconColor(activity.status)}`} />
+                        </div>
+                        <div className="flex-1">
+                          <div 
+                            className="font-light text-gray-900 dark:text-white"
+                            style={{ fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif' }}
+                          >
+                            {activity.description}
+                          </div>
+                          <div className="flex items-center gap-2 mt-1">
+                            <span 
+                              className={`text-xs px-2 py-0.5 rounded-full font-light ${getStatusColor(activity.status)}`}
+                              style={{ fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif' }}
+                            >
+                              {getStatusLabel(activity.status)}
+                            </span>
+                            <span 
+                              className="text-xs text-gray-500 dark:text-gray-400 font-light"
+                              style={{ fontFamily: '-apple-system, "SF Pro Display", BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif' }}
+                            >
+                              {new Date(activity.timestamp).toLocaleDateString()}
+                            </span>
+                          </div>
+                        </div>
+                        <ArrowRight className="w-4 h-4 text-gray-400" />
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
             </div>
           )}
 
-          {activeTab === 'Clients' && (
+          {activeTab === 'Accounts' && (
             <div className="animate-fade-in">
-              <ClientOverview
-                clients={clients}
-                onClientClick={handleClientClick}
-                onAddClient={() => {
-                  console.log('🔍 Dashboard: Add Client button clicked');
+              <AccountsOverview
+                accounts={[
+                  {
+                    id: 'acc-rbc-001',
+                    name: 'Business Chequing',
+                    type: 'bank',
+                    bank_name: 'RBC',
+                    account_number: '1234',
+                    is_active: true,
+                    balance: 12450.00
+                  },
+                  {
+                    id: 'acc-td-001',
+                    name: 'Business Savings',
+                    type: 'savings',
+                    bank_name: 'TD Canada Trust',
+                    account_number: '5678',
+                    is_active: true,
+                    balance: 35000.00
+                  },
+                  {
+                    id: 'acc-cc-001',
+                    name: 'Business Credit Card',
+                    type: 'credit_card',
+                    bank_name: 'RBC',
+                    account_number: '9012',
+                    is_active: true,
+                    balance: -2340.50
+                  },
+                  {
+                    id: 'acc-cc-002',
+                    name: 'Business Credit Card',
+                    type: 'credit_card',
+                    bank_name: 'TD Canada Trust',
+                    account_number: '3456',
+                    is_active: true,
+                    balance: -1890.25
+                  }
+                ]}
+                onAddAccount={() => {
+                  console.log('🔍 Dashboard: Add Account button clicked');
                   setShowClientModal(true);
-                  console.log('🔍 Dashboard: showClientModal set to true');
                 }}
               />
             </div>

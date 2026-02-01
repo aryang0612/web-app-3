@@ -5,6 +5,7 @@ import { motion } from 'framer-motion';
 import { Mic, MicOff, Sparkles } from 'lucide-react';
 import FloatingAIOrb from './FloatingAIOrb';
 import ClientProgressPopup from './ClientProgressPopup';
+import SearchResultsModal from './SearchResultsModal';
 
 interface SmartSearchBarProps {
   placeholder?: string;
@@ -29,6 +30,8 @@ const SmartSearchBar: React.FC<SmartSearchBarProps> = ({
   const [isOrbSpeaking, setIsOrbSpeaking] = useState(false);
   const [typedText, setTypedText] = useState('');
   const [showProgressPopup, setShowProgressPopup] = useState(false);
+  const [showSearchModal, setShowSearchModal] = useState(false);
+  const [searchModalQuery, setSearchModalQuery] = useState('');
   const inputRef = useRef<HTMLInputElement>(null);
 
   const handleFocus = () => {
@@ -53,8 +56,17 @@ const SmartSearchBar: React.FC<SmartSearchBarProps> = ({
   const handleInputKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === 'Enter') {
       const normalizedQuery = searchQuery.toLowerCase().trim();
+      
+      // Check for client progress popup trigger
       if (normalizedQuery.includes("bryan brosler") && normalizedQuery.includes("progress") && normalizedQuery.includes("file")) {
         setShowProgressPopup(true);
+        return;
+      }
+      
+      // Show search results modal for office supplies queries
+      if (normalizedQuery.includes("office supplies") || normalizedQuery.length > 0) {
+        setSearchModalQuery(searchQuery);
+        setShowSearchModal(true);
       }
     }
   };
@@ -264,6 +276,13 @@ const SmartSearchBar: React.FC<SmartSearchBarProps> = ({
         isOpen={showProgressPopup}
         onClose={() => setShowProgressPopup(false)}
         onReconcile={handleReconcileClick}
+      />
+
+      {/* Search Results Modal */}
+      <SearchResultsModal
+        isOpen={showSearchModal}
+        onClose={() => setShowSearchModal(false)}
+        query={searchModalQuery}
       />
     </div>
   );

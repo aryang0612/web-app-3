@@ -1378,7 +1378,7 @@ export default function ClientDetailPage() {
         ],
         transactions: [
           // Chase Checking transactions
-          { id: 'tx-1', accountId: 'chase-checking-account', date: '2024-07-02', description: 'Direct Deposit - Salary', payee: 'TechCorp Inc', category: 'Income', amount: 3250, balance: 6097.32, isCategorized: true, isETransfer: false },
+          { id: 'tx-1', accountId: 'chase-checking-account', date: '2024-07-02', description: 'Direct Deposit - Salary', payee: 'WaterWorks Inc', category: 'Income', amount: 3250, balance: 6097.32, isCategorized: true, isETransfer: false },
           { id: 'tx-2', accountId: 'chase-checking-account', date: '2024-07-03', description: 'Rent Payment', payee: 'Sunset Apartments', category: 'Housing', amount: -1850, balance: 4247.32, isCategorized: true, isETransfer: false },
           { id: 'tx-3', accountId: 'chase-checking-account', date: '2024-07-05', description: 'Grocery Shopping', payee: 'Whole Foods Market', category: 'Food & Dining', amount: -89.23, balance: 4030.64, isCategorized: true, isETransfer: false },
           { id: 'tx-4', accountId: 'chase-checking-account', date: '2024-07-07', description: 'Gas Station', payee: 'Shell', category: 'Transportation', amount: -52.18, balance: 3978.46, isCategorized: true, isETransfer: false },

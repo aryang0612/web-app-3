@@ -8,36 +8,21 @@ import { useAuth } from '../../context/AuthContext';
 import { useRouter } from 'next/navigation';
 
 export default function SignupPage() {
-  const { user } = useAuth();
   const router = useRouter();
-  const [isLoaded, setIsLoaded] = useState(false);
-  const supabase = getSupabaseClient();
 
   useEffect(() => {
-    // Smooth entrance animation
-    const timer = setTimeout(() => {
-      setIsLoaded(true);
-    }, 300);
-    return () => clearTimeout(timer);
-  }, []);
+    // Redirect to dashboard immediately - no auth needed
+    router.push('/dashboard');
+  }, [router]);
 
-  useEffect(() => {
-    if (user) {
-      // Redirect to home if already logged in
-      router.push('/');
-    }
-  }, [user, router]);
-
-  if (user) {
-    return (
-      <div className="min-h-screen bg-gradient-to-br from-emerald-900 via-teal-900 to-cyan-900 flex items-center justify-center">
-        <div className="text-white text-center">
-          <div className="animate-spin w-8 h-8 border-2 border-emerald-500 border-t-transparent rounded-full mx-auto mb-4"></div>
-          <p>Redirecting to Accrued...</p>
-        </div>
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-emerald-900 via-teal-900 to-cyan-900 flex items-center justify-center">
+      <div className="text-white text-center">
+        <div className="animate-spin w-8 h-8 border-2 border-emerald-500 border-t-transparent rounded-full mx-auto mb-4"></div>
+        <p>Redirecting to Accrued...</p>
       </div>
-    );
-  }
+    </div>
+  );
 
   return (
     <div className={`signup-page ${isLoaded ? 'loaded' : ''}`}>

@@ -18,7 +18,7 @@ const AuthContext = createContext<AuthContextType | undefined>(undefined);
 // Mock user object - authentication is disabled
 const mockUser: User = {
   id: 'mock-user-id',
-  email: 'user@accrued.com',
+  email: 'luke@waterworks.ca',
   aud: 'authenticated',
   role: 'authenticated',
   email_confirmed_at: new Date().toISOString(),
@@ -27,7 +27,7 @@ const mockUser: User = {
   last_sign_in_at: new Date().toISOString(),
   app_metadata: {},
   user_metadata: {
-    name: 'Accrued User',
+    name: 'Luke',
   },
   identities: [],
   created_at: new Date().toISOString(),

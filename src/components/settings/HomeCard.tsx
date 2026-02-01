@@ -63,7 +63,7 @@ export default function HomeCard() {
             8:21 AM
           </div>
           <div className="text-sm text-gray-600 dark:text-gray-400">
-            Monday, Jun 8
+            Wednesday, Jan 15, 2026
           </div>
         </div>
       </motion.div>
@@ -85,7 +85,7 @@ export default function HomeCard() {
           
           {/* Calendar Header */}
           <div className="flex items-center justify-between mb-4">
-            <h4 className="font-semibold text-gray-900 dark:text-white">August 2025</h4>
+            <h4 className="font-semibold text-gray-900 dark:text-white">January 2026</h4>
             <div className="flex gap-1">
               <button className="p-1 hover:bg-gray-200 dark:hover:bg-gray-700 rounded">
                 <svg className="w-4 h-4 text-gray-600 dark:text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -111,16 +111,17 @@ export default function HomeCard() {
           
           <div className="grid grid-cols-7 gap-1">
             {Array.from({ length: 35 }, (_, i) => {
-              const dayNumber = i - 3; // Adjust for month start
+              // January 2026 starts on Wednesday (index 3)
+              const dayNumber = i - 2; // Adjust for January 1st starting on Wednesday
               const isCurrentMonth = dayNumber > 0 && dayNumber <= 31;
-              const isToday = dayNumber === 4; // Aug 4th
+              const isToday = dayNumber === 15; // Jan 15th (current day)
               const hasEvent = [9, 15, 22, 28].includes(dayNumber);
               
               return (
                 <div
                   key={i}
                   className={`
-                    h-8 w-8 flex items-center justify-center text-xs rounded cursor-pointer
+                    h-8 w-8 flex items-center justify-center text-xs rounded cursor-pointer relative
                     ${!isCurrentMonth 
                       ? 'text-gray-400 dark:text-gray-600' 
                       : isToday 
@@ -146,15 +147,15 @@ export default function HomeCard() {
             <div className="space-y-2">
               <div className="flex items-center gap-2 text-xs">
                 <div className="w-2 h-2 bg-red-500 rounded-full"></div>
-                <span className="text-gray-600 dark:text-gray-400">Month-end close - Tomorrow 9:00 AM</span>
+                <span className="text-gray-600 dark:text-gray-400">WaterWorks board meeting - Jan 16, 9:00 AM</span>
               </div>
               <div className="flex items-center gap-2 text-xs">
                 <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
-                <span className="text-gray-600 dark:text-gray-400">Budget review - Aug 9, 2:00 PM</span>
+                <span className="text-gray-600 dark:text-gray-400">Q1 budget review - Jan 22, 2:00 PM</span>
               </div>
               <div className="flex items-center gap-2 text-xs">
                 <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                <span className="text-gray-600 dark:text-gray-400">Tax filing deadline - Aug 15</span>
+                <span className="text-gray-600 dark:text-gray-400">Equipment maintenance - Jan 28</span>
               </div>
             </div>
           </div>

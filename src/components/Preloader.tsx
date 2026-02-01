@@ -1,18 +1,11 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { Auth } from '@supabase/auth-ui-react';
-import { ThemeSupa } from '@supabase/auth-ui-shared';
-import { getSupabaseClient } from '../lib/supabase';
 import { useAuth } from '../context/AuthContext';
 
 const Preloader: React.FC<{ onFinish?: () => void; showLoginOverlay?: boolean }> = ({ onFinish, showLoginOverlay = true }) => {
   const [show, setShow] = useState(true);
-  const [showLogin, setShowLogin] = useState(false);
-  const [authKey, setAuthKey] = useState(0);
   const [isLoaded, setIsLoaded] = useState(false);
-
-  const supabase = getSupabaseClient();
   const { user, loading } = useAuth();
 
   // Smooth entrance animation
@@ -23,26 +16,20 @@ const Preloader: React.FC<{ onFinish?: () => void; showLoginOverlay?: boolean }>
     return () => clearTimeout(timer);
   }, []);
 
-  // Check if user is authenticated and launch app immediately
+  // Auto-launch immediately without authentication
   useEffect(() => {
-    if (user && !loading) {
+    // Small delay for smooth animation, then launch
+    const timer = setTimeout(() => {
       handleLaunch();
-    }
-  }, [user, loading]);
+    }, 1500);
+    return () => clearTimeout(timer);
+  }, []);
 
   const handleLaunch = () => {
     setShow(false);
     if (onFinish) onFinish();
   };
 
-  const handleShowLogin = () => {
-    setAuthKey(prev => prev + 1);
-    setShowLogin(true);
-  };
-
-  const handleCloseLogin = () => {
-    setShowLogin(false);
-  };
 
   if (!show) return null;
 
@@ -112,40 +99,21 @@ const Preloader: React.FC<{ onFinish?: () => void; showLoginOverlay?: boolean }>
           </div>
           
           <div className="action-section">
-            {!loading && !user && showLoginOverlay && (
-              <button className="cta-button" onClick={handleShowLogin}>
-                <div className="button-bg"></div>
-                <span className="button-text">Access Platform</span>
-                <div className="button-arrow">→</div>
-              </button>
-            )}
-            
-            {loading && (
-              <div className="loading-section">
-                <div className="loading-spinner">
-                  <div className="spinner-ring"></div>
-                  <div className="spinner-ring ring-2"></div>
-                  <div className="spinner-ring ring-3"></div>
-                </div>
-                <p className="loading-text">
-                  <span className="loading-accent">Initializing</span> platform...
-                </p>
+            <div className="loading-section">
+              <div className="loading-spinner">
+                <div className="spinner-ring"></div>
+                <div className="spinner-ring ring-2"></div>
+                <div className="spinner-ring ring-3"></div>
               </div>
-            )}
-            
-            {!loading && user && (
-              <div className="welcome-section">
-                <div className="welcome-icon">✨</div>
-                <p className="welcome-text">
-                  <span className="welcome-accent">Welcome back!</span> Launching your dashboard...
-                </p>
-              </div>
-            )}
+              <p className="loading-text">
+                <span className="loading-accent">Initializing</span> platform...
+              </p>
+            </div>
           </div>
         </div>
 
-        {/* Enhanced Login Modal */}
-        {showLogin && (
+        {/* Login Modal - Removed */}
+        {false && (
           <div className="login-overlay" onClick={(e) => e.target === e.currentTarget && handleCloseLogin()}>
             <div className="login-modal">
               <div className="modal-header">

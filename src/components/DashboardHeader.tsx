@@ -31,10 +31,8 @@ const DashboardHeader: React.FC<DashboardHeaderProps> = ({
 
   const greeting = getDynamicGreeting();
   const firstName = getFirstName(userName);
-  const fullText = `${greeting}, ${firstName}.`;
-  const subtitleText = unreviewedCount > 0 
-    ? `Your financial data is ready - ${unreviewedCount} items need review.`
-    : "Your financial data is ready for review.";
+  const fullText = `${greeting}, ${firstName}`;
+  const subtitleText = "Your business is 95.6% tax-ready for March.";
 
   // Typing animation effect for greeting
   useEffect(() => {
@@ -124,7 +122,7 @@ const DashboardHeader: React.FC<DashboardHeaderProps> = ({
       }}
     >
       <motion.h1 
-        className="text-4xl md:text-5xl font-medium mb-4 tracking-tight leading-tight py-2"
+        className="text-4xl md:text-5xl font-light mb-4 tracking-tight leading-tight py-2"
         variants={textVariants}
         transition={{
           duration: 0.4,
@@ -132,11 +130,11 @@ const DashboardHeader: React.FC<DashboardHeaderProps> = ({
           delay: 0.2
         }}
         style={{
-          background: 'linear-gradient(135deg, #667eea 0%, #764ba2 25%, #e879f9 50%, #ec4899 75%, #4facfe 100%)',
+          background: 'linear-gradient(135deg, #0D9488 0%, #14B8A6 25%, #2DD4BF 50%, #5EEAD4 75%, #99F6E4 100%)',
           WebkitBackgroundClip: 'text',
           WebkitTextFillColor: 'transparent',
           backgroundClip: 'text',
-          filter: 'drop-shadow(0 4px 12px rgba(147, 51, 234, 0.15))',
+          filter: 'drop-shadow(0 4px 12px rgba(13, 148, 136, 0.25))',
           minHeight: '1.2em'
         }}
       >
@@ -155,7 +153,7 @@ const DashboardHeader: React.FC<DashboardHeaderProps> = ({
           delay: 0.4
         }}
         style={{
-          background: 'linear-gradient(90deg, #6366f1, #8b5cf6, #ec4899)',
+          background: 'linear-gradient(90deg, #14B8A6, #2DD4BF, #5EEAD4)',
           WebkitBackgroundClip: 'text',
           WebkitTextFillColor: 'transparent',
           backgroundClip: 'text',

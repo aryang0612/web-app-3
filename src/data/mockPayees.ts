@@ -387,9 +387,9 @@ export const mockPayees: MockPayee[] = [
   // Income
   {
     id: 'payee-033',
-    name: 'TechCorp Inc',
+    name: 'WaterWorks Inc',
     category: 'Income',
-    photoUrl: '/payees/techcorp.jpg',
+    photoUrl: '/payees/waterworks.jpg',
     description: 'Technology company',
     commonAmounts: [3250.00, 3500.00, 3750.00, 4000.00],
     frequency: 'high',
